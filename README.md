@@ -13,19 +13,31 @@ question -> retrieve top 4 chunks (doc + page) -> answer with citations -> FastA
 
 ## Results
 
-Measured with `python eval/run_eval.py --k 4` on 20 hand-written questions, one expected page each,
-offline backend (no model, BM25 keyword retrieval):
+50 hand-written questions, one expected page each, spread over all six regulations. Same question
+set for both rows, `python eval/run_eval.py --k 4`.
 
-| metric | result |
-|---|---|
-| retrieval hit@1 | 10/20 (50%) |
-| retrieval hit@4 | 17/20 (85%) |
-| answer cites the expected page | 14/20 (70%) |
-| MRR | 0.633 |
+| backend | hit@1 | hit@4 | answer cites the expected page | MRR | latency p50 / p95 |
+|---|---|---|---|---|---|
+| lexical (BM25, no model) | 26/50 (52%) | 42/50 (84%) | 36/50 (72%) | 0.653 | 1.5 ms / 4.8 ms |
+| ollama (nomic-embed-text + qwen2.5:0.5b) | 22/50 (44%) | 38/50 (76%) | 0/50 (0%) | 0.568 | 10,361 ms / 15,058 ms |
 
-The full per-question output is in [docs/eval_output.txt](docs/eval_output.txt); the JSON is in
-`eval/results.json`. Numbers come from the offline backend. With Ollama the retrieval is dense
-(embeddings) instead of keyword, and the answer is generated rather than extracted.
+The second row is not the better one, and that is the result:
+
+- Dense retrieval was **worse** than keyword retrieval on this corpus (hit@4 76% against 84%).
+  The corpus is 921 chunks of legal text with near-duplicate wording across annexes, and BM25
+  with a phrase bonus keeps the page that defines the term ahead of the pages that repeat it.
+- Generated answers cited nothing: the 0.5B model writes fluent prose and ignores the
+  "(R157 p.10)" instruction. The `citations` array in the response is still the retrieved
+  evidence, so the API output stays checkable; the answer text is not.
+- Latency is end to end per question on 2 CPU cores with no GPU. A 3B model could not be loaded
+  on that machine at all (1.9 GB RAM, no swap), so 0.5B is what these numbers describe.
+
+Per-question output: [docs/eval_output.txt](docs/eval_output.txt) and
+[docs/eval_output_ollama.txt](docs/eval_output_ollama.txt). JSON: `eval/results.json` and
+`eval/results_ollama.json`.
+
+Because of that, `RAG_BACKEND=auto` prefers the keyword path unless an embedding index and both
+Ollama models are present, and the dense path is documented as experimental.
 
 ## Example
 
@@ -35,13 +47,13 @@ $ curl -s -X POST http://localhost:8000/ask \
     -d '{"question":"What is the maximum speed at which the ALKS is permitted to operate?"}'
 {
   "question": "What is the maximum speed at which the ALKS is permitted to operate?",
-  "answer": "The maximum speed up to which the system is permitted to operate is 60 km/h. (R157 p.6) ...",
+  "answer": "The maximum speed up to which the system is permitted to operate is 130 km/h. (R157 p.10) ...",
   "citations": [
-    {"doc": "R157", "page": 6, "score": 15.269, "snippet": "..."},
-    {"doc": "R157", "page": 45, "score": 13.445, "snippet": "..."}
+    {"doc": "R157", "page": 10, "score": 17.552, "snippet": "The maximum speed up to which the system is permitted to operate is 130 km/h."},
+    {"doc": "R157", "page": 44, "score": 11.54, "snippet": "..."}
   ],
   "backend": "lexical",
-  "latency_ms": 3
+  "latency_ms": 4
 }
 ```
 
@@ -78,8 +90,10 @@ python scripts/build_index.py --backend ollama   # writes data/index/vectors.npy
 RAG_BACKEND=ollama uvicorn app.main:app --reload
 ```
 
-With `RAG_BACKEND=auto` (the default) the service uses Ollama when it answers on
-`http://localhost:11434` and the index has vectors, otherwise it falls back to keyword retrieval.
+With `RAG_BACKEND=auto` (the default) the service uses Ollama only when three things are true:
+the server answers on `http://localhost:11434`, an embedding index exists at `data/index/vectors.npy`,
+and both `nomic-embed-text` and the generation model are pulled. Otherwise it falls back to keyword
+retrieval. The dense path is experimental: see Results for what it actually scored here.
 The fallback is deliberate: the demo never fails just because a model is missing.
 
 ## With Docker
@@ -100,7 +114,7 @@ The image builds the keyword index at build time, so it starts without any model
 python eval/run_eval.py --k 4
 ```
 
-`eval/questions.jsonl` holds 20 questions with the document and page that contain the answer.
+`eval/questions.jsonl` holds 50 questions with the document and page that contain the answer.
 The script reports hit@1, hit@k, MRR and whether the answer text cites the expected page, and
 writes `eval/results.json`.
 
@@ -122,7 +136,7 @@ writes `eval/results.json`.
 ```
 app/            config, corpus loader, retriever, generator, FastAPI app
 scripts/        download, extract, build_index, ask (CLI)
-eval/           20 questions + runner + results
+eval/           50 questions + runner + both result files
 data/           docs.json (sources), pages.jsonl.gz (page text), index/ (chunks)
 docs/           example output, evaluation output
 ```
@@ -149,7 +163,7 @@ are from the current corpus, not the old one.
 
 ## Limits
 
-- 20 evaluation questions is a small sample; the hit rates are indicative, not a benchmark.
+- 50 questions is still a small sample; the hit rates are indicative, not a benchmark.
 - The offline answer is extractive: it quotes sentences, it does not reason.
 - Chunking is fixed-size with no reranker, so a question whose wording misses the regulation's
   vocabulary can still retrieve the wrong page.

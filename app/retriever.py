@@ -104,6 +104,16 @@ def ollama_is_up(timeout: float = 1.5) -> bool:
         return False
 
 
+def ollama_models(timeout: float = 2.0) -> set:
+    """Names of the models pulled locally, so auto mode never picks a backend that cannot answer."""
+    try:
+        with urllib.request.urlopen(f"{config.OLLAMA_URL}/api/tags", timeout=timeout) as resp:
+            data = json.loads(resp.read().decode())
+    except (urllib.error.URLError, OSError, TimeoutError):
+        return set()
+    return {str(model.get("name", "")).split(":")[0] for model in data.get("models", [])}
+
+
 def embed_text(text: str, timeout: float = 120.0) -> List[float]:
     """One embedding from Ollama (nomic-embed-text by default)."""
     payload = json.dumps({"model": config.EMBED_MODEL, "prompt": text}).encode()

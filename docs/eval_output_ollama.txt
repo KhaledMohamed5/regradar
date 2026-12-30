@@ -1,0 +1,55 @@
+backend=ollama  k=4  questions=50
+id   expected    top-1       hit@k  cited  question
+q01  R155 p.7    R156 p.5    no     no     What must the vehicle manufacturer's monitoring cover after 
+q02  R155 p.6    R155 p.6    yes    no     Who submits the application for a Certificate of Compliance 
+q03  R155 p.3    R13H p.5    yes    no     What documents must accompany an application for vehicle typ
+q04  R155 p.8    R155 p.8    yes    no     What must the manufacturer implement to detect and prevent c
+q05  R156 p.2    R157 p.29   yes    no     What is a Software Update Management System (SUMS)?
+q06  R156 p.2    R156 p.2    yes    no     What is the RX Software Identification Number (RXSWIN)?
+q07  R156 p.5    R156 p.7    no     no     How must the vehicle user be able to learn about software up
+q08  R157 p.4    R157 p.4    yes    no     What is a transition demand?
+q09  R157 p.10   R157 p.3    yes    no     What is the maximum speed at which the ALKS is permitted to 
+q10  R157 p.8    R157 p.18   no     no     What must the system do if the driver does not resume contro
+q11  R157 p.4    R157 p.4    yes    no     What is a Minimum Risk Manoeuvre?
+q12  R157 p.19   R157 p.19   yes    no     When must a transition demand be initiated if the driver ava
+q13  R152 p.7    R152 p.7    yes    no     Within which speed range must the AEBS be active?
+q14  R152 p.7    R152 p.2    yes    no     What braking demand must the AEBS make when an imminent coll
+q15  R152 p.2    R152 p.6    no     no     What is a collision warning?
+q16  R079 p.5    R079 p.5    yes    no     What is an Emergency Steering Function (ESF)?
+q17  R079 p.4    R079 p.4    yes    no     What is ACSF of Category A?
+q18  R13H p.28   R13H p.28   yes    no     What are the Type-0 test conditions for the service braking 
+q19  R13H p.6    R079 p.46   no     no     What must the secondary braking system be able to do?
+q20  R13H p.29   R13H p.29   yes    no     What stopping distance must the secondary braking system ach
+q21  R155 p.2    R155 p.2    yes    no     What does risk assessment mean in the cyber security regulat
+q22  R155 p.8    R155 p.8    yes    no     What must the vehicle manufacturer identify and manage for t
+q23  R155 p.4    R155 p.8    yes    no     Who must have cybersecurity skills and automotive risk asses
+q24  R155 p.7    R155 p.8    yes    no     What must the manufacturer's processes ensure about the risk
+q25  R155 p.4    R155 p.8    no     no     What documentation supports the risk assessment for the vehi
+q26  R156 p.2    R156 p.6    yes    no     What is an over-the-air update?
+q27  R156 p.2    R156 p.5    yes    no     What is integrity validation data?
+q28  R156 p.7    R156 p.6    yes    no     What must be protected to prevent software updates from bein
+q29  R156 p.5    R156 p.6    no     no     What information must be kept about initial and updated soft
+q30  R156 p.5    R156 p.7    yes    no     How must software version information be handled for each RX
+q31  R157 p.4    R157 p.16   yes    no     What is an emergency manoeuvre?
+q32  R157 p.16   R157 p.16   yes    no     When must an emergency manoeuvre be carried out?
+q33  R157 p.16   R157 p.16   yes    no     When may an emergency manoeuvre be terminated?
+q34  R157 p.17   R157 p.16   no     no     What must the system do if an emergency manoeuvre leaves the
+q35  R157 p.6    R157 p.17   yes    no     What is an evasive lane crossing?
+q36  R152 p.2    R152 p.14   yes    no     What must the AEBS do if the driver does not respond to the 
+q37  R152 p.3    R157 p.74   no     no     What is a pedestrian target?
+q38  R152 p.6    R152 p.14   yes    no     What warning must be given when the AEBS fails?
+q39  R152 p.2    R152 p.15   yes    no     What should real-world conditions not cause in an AEBS?
+q40  R152 p.2    R152 p.2    yes    no     For which collision scenarios can an AEBS be approved?
+q41  R079 p.4    R079 p.4    yes    no     What is ACSF of Category B2?
+q42  R079 p.7    R079 p.28   no     no     When does a lane change procedure start?
+q43  R079 p.7    R157 p.13   no     no     What is a lane change manoeuvre?
+q44  R079 p.11   R079 p.64   yes    no     How must a CSF intervention be indicated to the driver?
+q45  R079 p.12   R079 p.12   yes    no     When must an acoustic warning be provided during a steering 
+q46  R13H p.8    R13H p.13   no     no     How must application of the parking brake be indicated?
+q47  R13H p.12   R13H p.12   yes    no     When is automatic actuation of the parking brake allowed?
+q48  R13H p.12   R13H p.12   yes    no     What happens to the parking brake once it is applied?
+q49  R13H p.11   R13H p.11   yes    no     What may happen to the acoustic device while the parking bra
+q50  R13H p.4    R13H p.4    yes    no     What does distribution of mass among the axles mean?
+
+hit@1 22/50 (44.0%)   hit@4 38/50 (76.0%)   citation accuracy 0/50 (0.0%)   MRR 0.568   latency p50 10361.5 ms / p95 15058.1 ms
+written to eval/results_ollama.json

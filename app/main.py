@@ -44,7 +44,10 @@ def load_index() -> None:
 
     backend = config.BACKEND
     if backend == "auto":
-        backend = "ollama" if (vectors is not None and retriever.ollama_is_up()) else "lexical"
+        # Dense is experimental: only use it when the index has vectors AND both models are pulled.
+        models = retriever.ollama_models() if vectors is not None else set()
+        ready = config.LLM_MODEL.split(":")[0] in models and config.EMBED_MODEL.split(":")[0] in models
+        backend = "ollama" if ready else "lexical"
     if backend == "ollama" and vectors is None:
         raise RuntimeError(
             "RAG_BACKEND=ollama but the index has no vectors. Run: python scripts/build_index.py --backend ollama"
