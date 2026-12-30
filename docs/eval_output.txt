@@ -1,0 +1,25 @@
+backend=lexical  k=4  questions=20
+id   expected    top-1       hit@k  cited  question
+q01  R155 p.7    R155 p.7    yes    yes    What must the vehicle manufacturer's monitoring cover after 
+q02  R155 p.6    R155 p.6    yes    yes    Who submits the application for a Certificate of Compliance 
+q03  R155 p.3    R152 p.4    yes    no     What documents must accompany an application for vehicle typ
+q04  R155 p.8    R155 p.8    yes    yes    What must the manufacturer implement to detect and prevent c
+q05  R156 p.2    R156 p.2    yes    yes    What is a Software Update Management System (SUMS)?
+q06  R156 p.2    R156 p.2    yes    yes    What is the RX Software Identification Number (RXSWIN)?
+q07  R156 p.5    R156 p.8    yes    yes    How must the vehicle user be able to learn about software up
+q08  R157 p.2    R157 p.9    no     no     What is a transition demand?
+q09  R157 p.6    R157 p.6    yes    yes    What is the maximum speed at which the ALKS is permitted to 
+q10  R157 p.6    R157 p.9    yes    yes    What must the system do if the driver does not resume contro
+q11  R157 p.3    R157 p.10   no     no     What is a Minimum Risk Manoeuvre?
+q12  R157 p.11   R157 p.11   yes    yes    When must a transition demand be initiated if the driver ava
+q13  R152 p.7    R152 p.9    yes    yes    Within which speed range must the AEBS be active?
+q14  R152 p.7    R152 p.9    yes    no     What braking demand must the AEBS make when an imminent coll
+q15  R152 p.2    R152 p.11   no     no     What is a collision warning?
+q16  R079 p.5    R079 p.5    yes    yes    What is an Emergency Steering Function (ESF)?
+q17  R079 p.4    R079 p.26   yes    no     What is ACSF of Category A?
+q18  R13H p.28   R13H p.28   yes    yes    What are the Type-0 test conditions for the service braking 
+q19  R13H p.6    R13H p.6    yes    yes    What must the secondary braking system be able to do?
+q20  R13H p.29   R13H p.29   yes    yes    What stopping distance must the secondary braking system ach
+
+hit@1 11/20 (55.0%)   hit@4 17/20 (85.0%)   citation accuracy 14/20 (70.0%)   MRR 0.658
+written to /workspace/unece-rag/eval/results.json

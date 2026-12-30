@@ -1,0 +1,16 @@
+$ curl -s -X POST http://localhost:8000/ask \
+    -H "Content-Type: application/json" \
+    -d '{"question":"What is the maximum speed at which the ALKS is permitted to operate?"}'
+
+{
+  "question": "What is the maximum speed at which the ALKS is permitted to operate?",
+  "answer": "The maximum speed up to which the system is permitted to operate is 60 km/h. (R157 p.6) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6) While the ALKS vehicle is not at standstill, the system shall adapt the speed to adjust the distance to a vehicle in front in the same lane to be equal or greater than the minimum following distance. (R157 p.6)",
+  "citations": [
+    {"doc": "R157", "page": 6, "score": 15.269, "snippet": "..."},
+    {"doc": "R157", "page": 45, "score": 13.445, "snippet": "..."},
+    {"doc": "R079", "page": 6, "score": 12.615, "snippet": "..."},
+    {"doc": "R079", "page": 6, "score": 10.797, "snippet": "..."}
+  ],
+  "backend": "lexical",
+  "latency_ms": 3
+}
