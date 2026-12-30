@@ -8,7 +8,9 @@ Two numbers come out:
 """
 import argparse
 import json
+import statistics
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,12 +40,14 @@ def main() -> None:
     print(f"backend={backend}  k={args.k}  questions={len(questions)}")
     print(f"{'id':<5}{'expected':<12}{'top-1':<12}{'hit@k':<7}{'cited':<7}question")
     for item in questions:
+        started = time.perf_counter()
         if backend == "ollama":
             hits = engine.search(retriever.embed_text(item["question"]), k=args.k)
             answer = generator.generate_with_ollama(item["question"], hits)
         else:
             hits = engine.search(item["question"], k=args.k)
             answer = generator.extractive_answer(item["question"], hits)
+        latency_ms = (time.perf_counter() - started) * 1000
 
         expected = (item["doc"], int(item["page"]))
         top = (hits[0][0].doc, hits[0][0].page) if hits else None
@@ -64,6 +68,7 @@ def main() -> None:
                 "top1": f"{top[0]} p.{top[1]}" if top else "-",
                 "rank": rank,
                 "cited": was_cited,
+                "latency_ms": round(latency_ms, 1),
                 "answer": answer,
             }
         )
@@ -73,6 +78,7 @@ def main() -> None:
             f"{'yes' if rank else 'no':<7}{'yes' if was_cited else 'no':<7}{item['question'][:60]}"
         )
 
+    latencies = sorted(row["latency_ms"] for row in rows)
     total = len(questions)
     summary = {
         "backend": backend,
@@ -85,13 +91,17 @@ def main() -> None:
         "hit_at_1_pct": round(100 * hit1 / total, 1),
         "hit_at_k_pct": round(100 * hitk / total, 1),
         "citation_accuracy_pct": round(100 * cited / total, 1),
+        "latency_p50_ms": round(statistics.median(latencies), 1) if latencies else None,
+        "latency_p95_ms": round(latencies[max(0, int(len(latencies) * 0.95) - 1)], 1) if latencies else None,
+        "llm_model": config.LLM_MODEL if backend == "ollama" else None,
+        "embed_model": config.EMBED_MODEL if backend == "ollama" else None,
     }
     print()
     print(
         f"hit@1 {hit1}/{total} ({summary['hit_at_1_pct']}%)   "
         f"hit@{args.k} {hitk}/{total} ({summary['hit_at_k_pct']}%)   "
         f"citation accuracy {cited}/{total} ({summary['citation_accuracy_pct']}%)   "
-        f"MRR {summary['mrr']}"
+        f"MRR {summary['mrr']}   latency p50 {summary['latency_p50_ms']} ms / p95 {summary['latency_p95_ms']} ms"
     )
     Path(args.out).write_text(json.dumps({"summary": summary, "rows": rows}, indent=2), encoding="utf-8")
     print(f"written to {args.out}")

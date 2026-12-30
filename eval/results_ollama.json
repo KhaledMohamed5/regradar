@@ -1,0 +1,520 @@
+{
+  "summary": {
+    "backend": "ollama",
+    "k": 4,
+    "questions": 50,
+    "hit_at_1": "22/50",
+    "hit_at_k": "38/50",
+    "mrr": 0.568,
+    "citation_accuracy": "0/50",
+    "hit_at_1_pct": 44.0,
+    "hit_at_k_pct": 76.0,
+    "citation_accuracy_pct": 0.0,
+    "latency_p50_ms": 10361.5,
+    "latency_p95_ms": 15058.1,
+    "llm_model": "qwen2.5:0.5b",
+    "embed_model": "nomic-embed-text"
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What must the vehicle manufacturer's monitoring cover after a vehicle is first registered?",
+      "expected": "R155 p.7",
+      "top1": "R156 p.5",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 8342.6,
+      "answer": "The retrieved pages do not contain the answer to this question."
+    },
+    {
+      "id": "q02",
+      "question": "Who submits the application for a Certificate of Compliance for CSMS?",
+      "expected": "R155 p.6",
+      "top1": "R155 p.6",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 7549.2,
+      "answer": "Manufacturer"
+    },
+    {
+      "id": "q03",
+      "question": "What documents must accompany an application for vehicle type approval?",
+      "expected": "R155 p.3",
+      "top1": "R13H p.5",
+      "rank": 4,
+      "cited": false,
+      "latency_ms": 12923.2,
+      "answer": "3.2.1. A description of the vehicle type with regard to the items mentioned in paragraph 2.4., together with a documentation package which gives access to the basic design of the AEBS and the means by which it is linked to other vehicle systems or by which it directly controls output variables. The numbers and/or symbols identifying the vehicle type shall be specified."
+    },
+    {
+      "id": "q04",
+      "question": "What must the manufacturer implement to detect and prevent cyberattacks against a vehicle type?",
+      "expected": "R155 p.8",
+      "top1": "R155 p.8",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 8911.2,
+      "answer": "The manufacturer must perform appropriate and sufficient testing to verify the effectiveness of the security measures implemented."
+    },
+    {
+      "id": "q05",
+      "question": "What is a Software Update Management System (SUMS)?",
+      "expected": "R156 p.2",
+      "top1": "R157 p.29",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 15058.1,
+      "answer": "9.3.1.1. As specified in the Software Update and Software Update Management System Regulation, for the purpose of ensuring the software of the System can be identified, an R157SWIN shall be used. The R157SWIN may be held on the vehicle or, if R157SWIN is not held on the vehicle, the manufacturer shall declare the software version(s) of the vehicle or single ECUs with the connection to the relevant type approvals to the Approval Authority."
+    },
+    {
+      "id": "q06",
+      "question": "What is the RX Software Identification Number (RXSWIN)?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.2",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 10332.8,
+      "answer": "The RX Software Identification Number (RXSWIN) is a dedicated identifier defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the Regulation No. X."
+    },
+    {
+      "id": "q07",
+      "question": "How must the vehicle user be able to learn about software updates?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.7",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 10734.5,
+      "answer": "The vehicle user should be able to be informed about an update before the update is executed. The information made available shall contain: (a) The purpose of the update. (b) Any changes implemented by the update on vehicle functions. (c) The expected time to complete execution of the update."
+    },
+    {
+      "id": "q08",
+      "question": "What is a transition demand?",
+      "expected": "R157 p.4",
+      "top1": "R157 p.4",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 11392.5,
+      "answer": "A transition demand is a logical and intuitive procedure to transfer the Dynamic Driving Task (DDT) from the system (automated control) to the human driver (manual control)."
+    },
+    {
+      "id": "q09",
+      "question": "What is the maximum speed at which the ALKS is permitted to operate?",
+      "expected": "R157 p.10",
+      "top1": "R157 p.3",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 8276.2,
+      "answer": "The maximum speed at which the ALKS is permitted to operate is 130 km/h."
+    },
+    {
+      "id": "q10",
+      "question": "What must the system do if the driver does not resume control during the transition phase?",
+      "expected": "R157 p.8",
+      "top1": "R157 p.18",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 14383.4,
+      "answer": "The system must continue to operate during the transition phase. If the driver does not resume control, the system shall not bring the vehicle to standstill unless required by the situation (e.g. due to vehicles or obstacles obstructing the path of the vehicle) or when caused by a haptic warning according to paragraph 6.4.1 started at speeds below 20 km/h."
+    },
+    {
+      "id": "q11",
+      "question": "What is a Minimum Risk Manoeuvre?",
+      "expected": "R157 p.4",
+      "top1": "R157 p.4",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 11210.3,
+      "answer": "A Minimum Risk Manoeuvre (MRM) is a procedure aimed at minimising risks in traffic, which is automatically performed by the system after a transition demand without driver response or in the case of a severe ALKS or vehicle failure."
+    },
+    {
+      "id": "q12",
+      "question": "When must a transition demand be initiated if the driver availability warning continues?",
+      "expected": "R157 p.19",
+      "top1": "R157 p.19",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 9897.3,
+      "answer": "If the warning continues for 15 seconds, a transition demand shall be initiated according to paragraph 5.4."
+    },
+    {
+      "id": "q13",
+      "question": "Within which speed range must the AEBS be active?",
+      "expected": "R152 p.7",
+      "top1": "R152 p.7",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 11456.5,
+      "answer": "Within the vehicle speed range between 20 km/h and 60 km/h."
+    },
+    {
+      "id": "q14",
+      "question": "What braking demand must the AEBS make when an imminent collision is detected?",
+      "expected": "R152 p.7",
+      "top1": "R152 p.2",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 11120.2,
+      "answer": "The AEBS must make a braking demand of at least 5.0 m/s2 when an imminent collision is detected."
+    },
+    {
+      "id": "q15",
+      "question": "What is a collision warning?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.6",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 9754.2,
+      "answer": "A collision warning is provided as specified in paragraph 5.5.1. and shall be triggered at the latest 0.8 seconds before the start of emergency braking."
+    },
+    {
+      "id": "q16",
+      "question": "What is an Emergency Steering Function (ESF)?",
+      "expected": "R079 p.5",
+      "top1": "R079 p.5",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 12655.0,
+      "answer": "ESF is a control function that can automatically detect a potential collision and automatically activate the vehicle steering system for a limited duration, to steer the vehicle with the purpose of avoiding or mitigating a collision, with another vehicle or when the obstruction of the subject vehicle\u2019s path is deemed imminent."
+    },
+    {
+      "id": "q17",
+      "question": "What is ACSF of Category A?",
+      "expected": "R079 p.4",
+      "top1": "R079 p.4",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 11877.9,
+      "answer": "ACSF of Category A means a function that operates at a speed no greater than 10 km/h to assist the driver, on demand, in low speed or parking manoeuvring."
+    },
+    {
+      "id": "q18",
+      "question": "What are the Type-0 test conditions for the service braking system?",
+      "expected": "R13H p.28",
+      "top1": "R13H p.28",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 15881.0,
+      "answer": "(A) Type-0 test with engine disconnected v\ns \u2264 100 km/h (0.1 v + 0.0060 v 2) (m/s 2)\n(B) Type-0 test with engine connected v\ns \u2264 80% v max \u2264 160 km/h (0.1 v + 0.0067 v 2) (m/s 2)"
+    },
+    {
+      "id": "q19",
+      "question": "What must the secondary braking system be able to do?",
+      "expected": "R13H p.6",
+      "top1": "R079 p.46",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 8774.8,
+      "answer": "The secondary braking system must be able to bring the vehicle to a halt in the conditions prescribed for secondary braking."
+    },
+    {
+      "id": "q20",
+      "question": "What stopping distance must the secondary braking system achieve from 100 km/h?",
+      "expected": "R13H p.29",
+      "top1": "R13H p.29",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 10792.3,
+      "answer": "0,1 v \u00fe 0,0158 v 2 \u00f0m\u00de"
+    },
+    {
+      "id": "q21",
+      "question": "What does risk assessment mean in the cyber security regulation?",
+      "expected": "R155 p.2",
+      "top1": "R155 p.2",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 9003.4,
+      "answer": "Risk assessment in the cyber security regulation means coordinated activities to direct and control an organization with regard to risk."
+    },
+    {
+      "id": "q22",
+      "question": "What must the vehicle manufacturer identify and manage for the vehicle type being approved?",
+      "expected": "R155 p.8",
+      "top1": "R155 p.8",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 10033.1,
+      "answer": "The vehicle manufacturer shall identify and manage for the vehicle type being approved the supplier-related risks and critical elements of the vehicle type."
+    },
+    {
+      "id": "q23",
+      "question": "Who must have cybersecurity skills and automotive risk assessment knowledge?",
+      "expected": "R155 p.4",
+      "top1": "R155 p.8",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 7506.3,
+      "answer": "The vehicle manufacturer must have competent personnel with appropriate cybersecurity skills and specific automotive risk assessments knowledge (1)."
+    },
+    {
+      "id": "q24",
+      "question": "What must the manufacturer's processes ensure about the risk assessment over time?",
+      "expected": "R155 p.7",
+      "top1": "R155 p.8",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 7668.0,
+      "answer": "The manufacturer's processes must ensure that the risk assessment over time remains relevant and effective."
+    },
+    {
+      "id": "q25",
+      "question": "What documentation supports the risk assessment for the vehicle type?",
+      "expected": "R155 p.4",
+      "top1": "R155 p.8",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 12660.3,
+      "answer": "The vehicle manufacturer shall protect the vehicle type against risks identified in the vehicle manufacturer\u2019s risk assessment. Proportionate mitigations shall be implemented to protect the vehicle type. The mitigations implemented shall include all mitigations referred to in Annex 5, Part B and C which are relevant for the risks identified. However, if a mitigation referred to in Annex 5, Part B or C, is not relevant or not sufficient for the risk, the manufacturer shall implement additional measures."
+    },
+    {
+      "id": "q26",
+      "question": "What is an over-the-air update?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.6",
+      "rank": 4,
+      "cited": false,
+      "latency_ms": 8600.5,
+      "answer": "An over-the-air update is any method of making data transfers wirelessly instead of using a cable or other local connection."
+    },
+    {
+      "id": "q27",
+      "question": "What is integrity validation data?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.5",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 9033.9,
+      "answer": "Integrity validation data is a representation of digital data, against which comparisons can be made to detect errors or changes in the data."
+    },
+    {
+      "id": "q28",
+      "question": "What must be protected to prevent software updates from being compromised?",
+      "expected": "R156 p.7",
+      "top1": "R156 p.6",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 9520.7,
+      "answer": "7.1.3.3. The processes used to verify and validate software functionality and code for the software used in the vehicle are appropriate."
+    },
+    {
+      "id": "q29",
+      "question": "What information must be kept about initial and updated software versions?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.6",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 8394.0,
+      "answer": "The retrieved pages do not contain the answer to this question."
+    },
+    {
+      "id": "q30",
+      "question": "How must software version information be handled for each RXSWIN?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.7",
+      "rank": 4,
+      "cited": false,
+      "latency_ms": 10177.7,
+      "answer": "Each RXSWIN shall be easily readable in a standardized way via the use of an electronic communication interface, at least by the standard interface (OBD port)."
+    },
+    {
+      "id": "q31",
+      "question": "What is an emergency manoeuvre?",
+      "expected": "R157 p.4",
+      "top1": "R157 p.16",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 11511.2,
+      "answer": "An emergency manoeuvre is a manoeuvre performed by the system in case of an event in which the vehicle is at imminent collision risk and has the purpose of avoiding or mitigating a collision."
+    },
+    {
+      "id": "q32",
+      "question": "When must an emergency manoeuvre be carried out?",
+      "expected": "R157 p.16",
+      "top1": "R157 p.16",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 8528.9,
+      "answer": "5.3.3.3. After an emergency manoeuvre is terminated the system shall continue to operate."
+    },
+    {
+      "id": "q33",
+      "question": "When may an emergency manoeuvre be terminated?",
+      "expected": "R157 p.16",
+      "top1": "R157 p.16",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 7716.9,
+      "answer": "5.3.3.1. After an emergency manoeuvre is terminated the system shall continue to operate."
+    },
+    {
+      "id": "q34",
+      "question": "What must the system do if an emergency manoeuvre leaves the vehicle at standstill?",
+      "expected": "R157 p.17",
+      "top1": "R157 p.16",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 10550.4,
+      "answer": "5.4.4.1.1. Notwithstanding paragraph 5.4.4.1. a minimum risk manoeuvre may be initiated immediately in case of a severe ALKS or severe vehicle failure."
+    },
+    {
+      "id": "q35",
+      "question": "What is an evasive lane crossing?",
+      "expected": "R157 p.6",
+      "top1": "R157 p.17",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 10939.8,
+      "answer": "An evasive lane crossing is an emergency manoeuvre that results in the ALKS vehicle crossing a lane marking."
+    },
+    {
+      "id": "q36",
+      "question": "What must the AEBS do if the driver does not respond to the warning?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.14",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 9791.3,
+      "answer": "The AEBS must take immediate action if the driver does not respond to the warning."
+    },
+    {
+      "id": "q37",
+      "question": "What is a pedestrian target?",
+      "expected": "R152 p.3",
+      "top1": "R157 p.74",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 10390.1,
+      "answer": "A pedestrian target is a soft target that represents a pedestrian."
+    },
+    {
+      "id": "q38",
+      "question": "What warning must be given when the AEBS fails?",
+      "expected": "R152 p.6",
+      "top1": "R152 p.14",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 11363.0,
+      "answer": "5.1.4.2. If the system has not been initially set up after a cumulative driving time of 15 seconds above a speed of 10km/h, information of this status shall be indicated to the driver. This information shall exist until the system has been successfully initially set up."
+    },
+    {
+      "id": "q39",
+      "question": "What should real-world conditions not cause in an AEBS?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.15",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 10468.5,
+      "answer": "The Regulation provides the requirements for the approval of an AEBS designed to avoid collision either with cars or pedestrians or both."
+    },
+    {
+      "id": "q40",
+      "question": "For which collision scenarios can an AEBS be approved?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.2",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 21084.1,
+      "answer": "1. Collision warning scenario: When an imminent collision with a preceding vehicle of Category M1, in the same lane is detected with a relative speed above that speed up to which the subject vehicle is able to avoid the collision (within the conditions specified in paragraph 5.2.1.4.).\n\n2. Collision warning scenario: When an imminent collision with a preceding vehicle of Category N1, in the same lane is detected with a relative speed above that speed up to which the subject vehicle is able to avoid the collision (within the conditions specified in paragraph 5.2.1.4.).\n\n3. Collision warning scenario: When an imminent collision with a preceding vehicle of Category N1 and a pedestrian, in the same lane is detected with a relative speed above that speed up to which the subject vehicle is able to avoid the collision (within the conditions specified in paragraph 5.2.1.4.).\n\n4. Collision warning scenario: When an imminent collision with a preceding vehicle of Category N2 and a pedestrian, in the same lane is detected with a relative speed above that speed up to"
+    },
+    {
+      "id": "q41",
+      "question": "What is ACSF of Category B2?",
+      "expected": "R079 p.4",
+      "top1": "R079 p.4",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 9615.6,
+      "answer": "2.3.4.1.5. \"ACSF of Category B2\" means a function which is initiated/activated by the driver and which can indicate the possibility of a single lateral manoeuvre (e.g. lane change) but performs that function only following a confirmation by the driver."
+    },
+    {
+      "id": "q42",
+      "question": "When does a lane change procedure start?",
+      "expected": "R079 p.7",
+      "top1": "R079 p.28",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 11290.4,
+      "answer": "When the lane change procedure starts, the ACSF of Category B1 shall be suspended and the ACSF of Category C shall carry on the lane keeping function of ACSF of category B1, until the lane change manoeuvre starts."
+    },
+    {
+      "id": "q43",
+      "question": "What is a lane change manoeuvre?",
+      "expected": "R079 p.7",
+      "top1": "R157 p.13",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 11313.6,
+      "answer": "A lane change manoeuvre is a procedure where the vehicle changes lanes to avoid a collision."
+    },
+    {
+      "id": "q44",
+      "question": "How must a CSF intervention be indicated to the driver?",
+      "expected": "R079 p.11",
+      "top1": "R079 p.64",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 15001.2,
+      "answer": "The test requirements are fulfilled if:\n(a) An optical warning signal is provided for each intervention, as long as the intervention exists, and\n(b) An acoustic or haptic warning signal, as relevant, is provided at the second and third intervention,\nand\n(c) The acoustic or haptic warning signal, as relevant, at the third intervention is at least 10 s longer than the one\nat the second intervention.\nNOT_IN_CONTEXT"
+    },
+    {
+      "id": "q45",
+      "question": "When must an acoustic warning be provided during a steering intervention?",
+      "expected": "R079 p.12",
+      "top1": "R079 p.12",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 15268.5,
+      "answer": "5.1.6.1.2.3. For vehicles of categories M2 and M3 equipped with a Lane Departure Warning System (LDWS) fulfilling the technical requirements of Regulation No. 130, the acoustic warning signal specified in paragraphs 5.1.6.1.2.1. and 5.1.6.1.2.2. may be replaced by a haptic warning, provided it is not solely given via the steering wheel."
+    },
+    {
+      "id": "q46",
+      "question": "How must application of the parking brake be indicated?",
+      "expected": "R13H p.8",
+      "top1": "R13H p.13",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 10490.5,
+      "answer": "The parking brake must be applied by means of a non-flashing red signal, which shall be used to indicate 'parking brake applied'."
+    },
+    {
+      "id": "q47",
+      "question": "When is automatic actuation of the parking brake allowed?",
+      "expected": "R13H p.12",
+      "top1": "R13H p.12",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 10004.4,
+      "answer": "When the vehicle is stationary, the automatic actuation of the parking brake is allowed."
+    },
+    {
+      "id": "q48",
+      "question": "What happens to the parking brake once it is applied?",
+      "expected": "R13H p.12",
+      "top1": "R13H p.12",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 8278.7,
+      "answer": "Once the parking brake is applied, it remains engaged independently of the status of the ignition (start) switch."
+    },
+    {
+      "id": "q49",
+      "question": "What may happen to the acoustic device while the parking brake is applied?",
+      "expected": "R13H p.11",
+      "top1": "R13H p.11",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 9823.3,
+      "answer": "The acoustic device may be rendered inoperative while the parking brake is applied."
+    },
+    {
+      "id": "q50",
+      "question": "What does distribution of mass among the axles mean?",
+      "expected": "R13H p.4",
+      "top1": "R13H p.4",
+      "rank": 1,
+      "cited": false,
+      "latency_ms": 9710.0,
+      "answer": "distribution of the effect of the gravity on the mass of the vehicle and/or its contents among the axles."
+    }
+  ]
+}

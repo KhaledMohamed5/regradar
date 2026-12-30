@@ -2,14 +2,18 @@
   "summary": {
     "backend": "lexical",
     "k": 4,
-    "questions": 20,
-    "hit_at_1": "10/20",
-    "hit_at_k": "17/20",
-    "mrr": 0.633,
-    "citation_accuracy": "14/20",
-    "hit_at_1_pct": 50.0,
-    "hit_at_k_pct": 85.0,
-    "citation_accuracy_pct": 70.0
+    "questions": 50,
+    "hit_at_1": "26/50",
+    "hit_at_k": "42/50",
+    "mrr": 0.653,
+    "citation_accuracy": "36/50",
+    "hit_at_1_pct": 52.0,
+    "hit_at_k_pct": 84.0,
+    "citation_accuracy_pct": 72.0,
+    "latency_p50_ms": 1.5,
+    "latency_p95_ms": 4.8,
+    "llm_model": null,
+    "embed_model": null
   },
   "rows": [
     {
@@ -19,6 +23,7 @@
       "top1": "R155 p.7",
       "rank": 1,
       "cited": true,
+      "latency_ms": 7.1,
       "answer": "The vehicle manufacturer shall demonstrate that the processes used within their Cybersecurity Management System will ensure that the monitoring referred to in paragraph 7.2.2.2(g) shall be continual. (R155 p.7) (a) Include vehicles after first registration in the monitoring; (R155 p.7) The vehicle manufacturer may obtain a new vehicle approval for the purpose of differentiating software versions intended to be used on vehicles already registered in the market from the software versions that are used on new vehicles. (R157 p.30)"
     },
     {
@@ -28,6 +33,7 @@
       "top1": "R155 p.6",
       "rank": 1,
       "cited": true,
+      "latency_ms": 0.9,
       "answer": "When this assessment has been satisfactorily completed and in receipt of a signed declaration from the manufacturer according to the model as defined in Appendix 1 to Annex 1, a certificate named Certificate of Compliance for CSMS as described in Annex 4 to this Regulation (hereinafter the Certificate of Compliance for CSMS) shall be granted to the manufacturer. (R155 p.6) The Approval Authority or its Technical Service shall use the model set out in Annex 4 to this Regulation for the Certificate of Compliance for CSMS. (R155 p.6) The Certificate of Compliance for CSMS shall remain valid for a maximum of three years from the date of deliverance of the certificate unless it is withdrawn. (R155 p.6)"
     },
     {
@@ -37,6 +43,7 @@
       "top1": "R152 p.4",
       "rank": 3,
       "cited": false,
+      "latency_ms": 4.0,
       "answer": "The application for approval of a vehicle type with regard to the AEBS shall be submitted by the vehicle manufacturer or by his authorised representative. (R152 p.4) The application for approval of a vehicle type with regard to the ALKS shall be submitted by the vehicle manufacturer or by the manufacturer\u2019s authorized representative. (R157 p.7) The application for approval of a vehicle type with regard to braking shall be submitted by the vehicle manufacturer or by his duly accredited representative. (R13H p.5)"
     },
     {
@@ -46,6 +53,7 @@
       "top1": "R155 p.8",
       "rank": 1,
       "cited": true,
+      "latency_ms": 5.2,
       "answer": "(a) Detect and prevent cyberattacks against vehicles of the vehicle type; (R155 p.8) The vehicle manufacturer shall implement measures for the vehicle type to: (R155 p.8) (b) Support the monitoring capability of the vehicle manufacturer with regards to detecting threats, vulnerabilities and cyberattacks relevant to the vehicle type; (R155 p.8)"
     },
     {
@@ -55,6 +63,7 @@
       "top1": "R156 p.2",
       "rank": 1,
       "cited": true,
+      "latency_ms": 2.5,
       "answer": "\u2018Software Update Management System (SUMS)\u2019 means a systematic approach defining organizational processes and procedures to comply with the requirements for delivery of software updates according to this Regulation. (R156 p.2) Software update and software updates management system If the system permits software updates, the effectiveness of the software update procedures and processes shall be demonstrated by compliance with UN Regulation No. (R157 p.29) 156 (Software Update and Software Update Management System). (R157 p.29)"
     },
     {
@@ -64,6 +73,7 @@
       "top1": "R156 p.2",
       "rank": 1,
       "cited": true,
+      "latency_ms": 1.1,
       "answer": "\u2018RX Software Identification Number (RXSWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the Regulation No X type approval relevant characteristics of the vehicle. (R156 p.2) \"R157 Software Identification Number (R157SWIN)\" means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the electronic control system contributing to the UN Regulation No. (R157 p.5) Documentation describing the configuration of any relevant type approved systems before and after an update, this shall include unique identification for the type approved system\u2019s hardware and software (including software versions) and any relevant vehicle or system parameters; (R156 p.6)"
     },
     {
@@ -73,6 +83,7 @@
       "top1": "R156 p.8",
       "rank": 4,
       "cited": true,
+      "latency_ms": 5.6,
       "answer": "(b) The vehicle user is able to be informed about the changes implemented and any related updates to the user manual (if applicable). (R156 p.8) A process whereby the vehicle user is able to be informed about updates; (R156 p.5) The vehicle manufacturer shall demonstrate that the vehicle user is able to be informed about an update before the update is executed. (R156 p.7)"
     },
     {
@@ -82,6 +93,7 @@
       "top1": "R157 p.79",
       "rank": null,
       "cited": false,
+      "latency_ms": 0.5,
       "answer": "System behaviour during a MRM (a) Termination only upon driver take over or standstill (b) Activation of hazard warning lights when reaching standstill (c) Re-activation disabled if MRM was triggered Transition demand & behaviour/escalation Initiation of an MRM after Transition Demand Events leading to a Transition Demand (a) Planned transition (b) Unplanned transition Transition demand when driver not present or unbuckled Transition Demand in case of Failure 5.1.1.1. (R157 p.79) System reaction in case of a collision which results in a transition demand 5.3. (R157 p.79) During the transition phase, the transition demand shall be escalated latest after 4 s after the start of the transition demand. (R157 p.18)"
     },
     {
@@ -91,6 +103,7 @@
       "top1": "R157 p.10",
       "rank": 1,
       "cited": true,
+      "latency_ms": 1.9,
       "answer": "The maximum speed up to which the system is permitted to operate is 130 km/h. (R157 p.10) A specified maximum speed of more than 60 km/h shall be permitted only if the ALKS is capable of performing an MRM lane change according to paragraph 5.2.6. (R157 p.10) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6)"
     },
     {
@@ -100,6 +113,7 @@
       "top1": "R157 p.17",
       "rank": 2,
       "cited": true,
+      "latency_ms": 4.0,
       "answer": "If the driver fails to resume control of the DDT during the transition phase, the system shall perform a minimum risk manoeuvre. (R157 p.8) During the transition phase and the MRM, the system shall instruct the driver in an intuitive and unambiguous way to take over manual control of the vehicle. (R157 p.23) In case of a planned event that would prevent the ALKS from continuing the operation, a transition demand shall be given early enough to ensure the minimal risk manoeuvre, in case the driver would not resume control, would bring the vehicle to standstill before the planned event occurs. (R157 p.17)"
     },
     {
@@ -109,6 +123,7 @@
       "top1": "R157 p.18",
       "rank": null,
       "cited": false,
+      "latency_ms": 0.9,
       "answer": "e generated with the start of the minimum risk manoeuvre but suspended during a LCP. (R157 p.18) A minimum risk manoeuvre shall only be terminated once the system is deactivated or the system has brought the vehicle to a standstill. (R157 p.18) The system shall be deactivated at the end of any minimum risk manoeuvre. (R157 p.18)"
     },
     {
@@ -118,6 +133,7 @@
       "top1": "R157 p.19",
       "rank": 1,
       "cited": true,
+      "latency_ms": 2.1,
       "answer": "As soon as the driver is deemed to be unavailable, or fewer than two availability criteria can be monitored, the system shall immediately provide a distinctive warning until appropriate actions of the driver are detected or until a transition demand is initiated. (R157 p.19) 6.1.2 Driver presence A transition demand shall be initiated according to paragraph 5.4. (R157 p.19) Driver availability The system shall detect if the driver is available and in an appropriate driving position to respond to a transition demand by monitoring the driver. (R157 p.19)"
     },
     {
@@ -127,6 +143,7 @@
       "top1": "R152 p.9",
       "rank": 2,
       "cited": true,
+      "latency_ms": 1.6,
       "answer": "Speed range The system shall be active at least within the vehicle speed range between 20 km/h and 60 km/h and at all vehicle load conditions, unless deactivated as per paragraph 5.4. (R152 p.9) Speed Reduction by Braking Demand In absence of driver's input which would lead to interruption according to paragraph 5.3.2., the AEBS shall be able to achieve an impact speed that is less or equal to the maximum relative impact speed as shown in the following table, provided: (R152 p.9) speed range between 10 km/h and 60 km/h and at all vehicle load conditions, unless deactivated as per paragraph 5.4. (R152 p.7)"
     },
     {
@@ -136,6 +153,7 @@
       "top1": "R152 p.9",
       "rank": 4,
       "cited": false,
+      "latency_ms": 2.3,
       "answer": "Emergency Braking When the system has detected the possibility of an imminent collision, there shall be a braking demand of at least 5.0 m/s2 to the service braking system of the vehicle. (R152 p.9) \"Advanced Emergency Braking System (AEBS)\" means a system which can automatically detect an imminent forward collision and activate the vehicle braking system to decelerate the vehicle with the purpose of avoiding or mitigating a collision. (R152 p.2) \"Collision Warning\" means a warning emitted by the AEBS to the driver when the AEBS has detected an imminent forward collision. (R152 p.2)"
     },
     {
@@ -145,6 +163,7 @@
       "top1": "R152 p.11",
       "rank": null,
       "cited": false,
+      "latency_ms": 0.6,
       "answer": "Collision warning When the AEBS has detected the possibility of a collision with a bicycle crossing the road at a constant speed of 15 km/h (within the conditions specified in paragraph 5.2.3.4.) a collision warning shall be provided as specified in paragraph 5.5.1. (R152 p.11) The collision warning may be aborted if the conditions prevailing a collision are no longer present. (R152 p.11) This does not prohibit higher deceleration demand values than 5 m/s2 during the collision warning for very short durations, e.g. (R152 p.11)"
     },
     {
@@ -154,6 +173,7 @@
       "top1": "R157 p.21",
       "rank": 2,
       "cited": true,
+      "latency_ms": 1.4,
       "answer": "Advanced Emergency Braking System (AEBS), Electronic Stability Control (ESC), Brake Assist System (BAS) or Emergency Steering Function (ESF)) shall not be deactivated in case of deactivation of ALKS. (R157 p.21) \"Emergency Steering Function (ESF)\" means a control function which can automatically detect a potential collision and automatically activate the vehicle steering system for a limited duration, to steer the vehicle with the purpose of avoiding or mitigating a collision, with: (R079 p.5) \"Risk Mitigation Function (RMF)\" means an emergency function which can, in the event the driver becomes unresponsive, automatically activate the vehicle steering system for a limited duration to steer the vehicle with the purpose of bringing the vehicle to a safe stop within a target stop area. (R079 p.5)"
     },
     {
@@ -163,6 +183,7 @@
       "top1": "R079 p.26",
       "rank": 3,
       "cited": false,
+      "latency_ms": 0.6,
       "answer": "(Reserved for ACSF of Category B2) 5.6.4. (R079 p.26) Special Provisions for ACSF of Category C Power-driven vehicles equipped with an ACSF of Category C and trailers supporting lane change function(s) shall fulfil the relevant following requirements. (R079 p.26) A power-driven vehicle equipped with an ACSF of Category C shall also be equipped with an ACSF of Category B1 complying with the requirements of this UN Regulation. (R079 p.26)"
     },
     {
@@ -172,6 +193,7 @@
       "top1": "R13H p.28",
       "rank": 1,
       "cited": true,
+      "latency_ms": 3.8,
       "answer": "of this annex) the hot performance of the service braking system shall be measured in the same conditions (and in particular at a mean control force no greater than the mean force actually used) as for the Type-0 test with the engine disconnected (the temperature conditions may be different). (R13H p.27) Recovery performance At the end of the recovery procedure, the recovery performance of the service braking system shall be measured in the same conditions as for the Type-0 test with the engine disconnected (the temperature conditions may be different), using a mean force on the control, which is not more than the mean control force used in the corresponding Type-0 test. (R13H p.28) emperature conditions may be different), using a mean force on the control, which is not more than the mean control force used in the corresponding Type-0 test. (R13H p.28)"
     },
     {
@@ -181,6 +203,7 @@
       "top1": "R13H p.6",
       "rank": 1,
       "cited": true,
+      "latency_ms": 2.3,
       "answer": "below, or of any other failure of the service braking system (malfunction, partial or total exhaustion of an energy reserve), that part of the service braking system which is not affected by the failure, shall be able to bring the vehicle to a halt in the conditions prescribed for secondary braking; (R13H p.7) Secondary braking system The secondary braking system shall make it possible by application of the service brake control to halt the vehicle within a reasonable distance in the event of failure of the service braking system. (R13H p.6) Where braking torque for a particular axle or axles is provided by both a friction braking system and an electrical regenerative braking system of category B, disconnection of the latter source is permitted, providing that the friction braking source remains permanently connected and able to provide the compen\u00ad sation referred to in paragraph 5.2.7.1. (R13H p.9)"
     },
     {
@@ -190,7 +213,308 @@
       "top1": "R13H p.29",
       "rank": 1,
       "cited": true,
+      "latency_ms": 4.4,
       "answer": "The secondary braking system shall give a stopping distance not exceeding the following value: (R13H p.29) ll be possible after eight full stroke actuations of the service brake control, to achieve at the ninth application, at least the performance prescribed for the secondary (emergency) braking system (see table below). (R079 p.46) The performance of a braking system shall be determined by measuring the stopping distance in relation to the initial speed of the vehicle and/or by measuring the mean fully developed deceleration during the test. (R13H p.24)"
+    },
+    {
+      "id": "q21",
+      "question": "What does risk assessment mean in the cyber security regulation?",
+      "expected": "R155 p.2",
+      "top1": "R157 p.67",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 2.5,
+      "answer": "under the UN Regulation No 155 on Cyber Security and Cyber Security Management System). (R157 p.67) Cyber security (cross reference to the cyber regulation is possible) 9.1. (R157 p.36) (viii) Cyber-attacks having an impact on the safety of the vehicle (can be done through the analysis done under the UN Regulation No 155 on Cyber Security and Cyber Security Management System). (R157 p.67)"
+    },
+    {
+      "id": "q22",
+      "question": "What must the vehicle manufacturer identify and manage for the vehicle type being approved?",
+      "expected": "R155 p.8",
+      "top1": "R155 p.8",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 4.8,
+      "answer": "The vehicle manufacturer shall identify and manage, for the vehicle type being approved, supplier-related risks. (R155 p.8) The vehicle manufacturer shall identify the critical elements of the vehicle type and perform an exhaustive risk assessment for the vehicle type and shall treat/manage the identified risks appropriately. (R155 p.8) The manufacturer shall have a valid Certificate of Compliance for the Cybersecurity Management System relevant to the vehicle type being approved. (R155 p.8)"
+    },
+    {
+      "id": "q23",
+      "question": "Who must have cybersecurity skills and automotive risk assessment knowledge?",
+      "expected": "R155 p.4",
+      "top1": "R155 p.4",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.3,
+      "answer": "(a) Competent personnel with appropriate cybersecurity skills and specific automotive risk assessments knowledge (1); (R155 p.4) Sampling shall be focused but not limited to risks that are assessed as high during the risk assessment. (R155 p.4) (a) The vehicle manufacturer did not perform the exhaustive risk assessment referred to in paragraph 7.3.3; (R155 p.4)"
+    },
+    {
+      "id": "q24",
+      "question": "What must the manufacturer's processes ensure about the risk assessment over time?",
+      "expected": "R155 p.7",
+      "top1": "R155 p.7",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 3.7,
+      "answer": "The vehicle manufacturer shall demonstrate the processes and procedures they will use to ensure that, when an over the air update requires a specific skilled or complex action, for example recalibrate a sensor post- programming, in order to complete the update process, the update can only proceed when a person skilled to do that action is present or is in control of the process. (R156 p.6) (f) The processes used for ensuring that the risk assessment is kept current; (R155 p.7) The vehicle manufacturer shall identify the critical elements of the vehicle type and perform an exhaustive risk assessment for the vehicle type and shall treat/manage the identified risks appropriately. (R155 p.8)"
+    },
+    {
+      "id": "q25",
+      "question": "What documentation supports the risk assessment for the vehicle type?",
+      "expected": "R155 p.4",
+      "top1": "R155 p.8",
+      "rank": 2,
+      "cited": false,
+      "latency_ms": 4.0,
+      "answer": "The vehicle manufacturer shall identify the critical elements of the vehicle type and perform an exhaustive risk assessment for the vehicle type and shall treat/manage the identified risks appropriately. (R155 p.8) The risk assessment shall consider the individual elements of the vehicle type and their interactions. (R155 p.8) The vehicle manufacturer shall protect the vehicle type against risks identified in the vehicle manufacturer\u2019s risk assessment. (R155 p.8)"
+    },
+    {
+      "id": "q26",
+      "question": "What is an over-the-air update?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.2",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 0.5,
+      "answer": "\u2018Over-the-Air (OTA) update\u2019 means any method of making data transfers wirelessly instead of using a cable or other local connection. (R156 p.2)"
+    },
+    {
+      "id": "q27",
+      "question": "What is integrity validation data?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.5",
+      "rank": 2,
+      "cited": true,
+      "latency_ms": 1.0,
+      "answer": "A process whereby information regarding all initial and updated software versions, including integrity validation data, and relevant hardware components of a type approved system can be uniquely identified; (R156 p.5) This shall include the ability to update information regarding the software versions and their integrity validation data of all relevant software for each RXSWIN; (R156 p.5) \u2018Integrity validation data\u2019 means a representation of digital data, against which comparisons can be made to detect errors or changes in the data. (R156 p.2)"
+    },
+    {
+      "id": "q28",
+      "question": "What must be protected to prevent software updates from being compromised?",
+      "expected": "R156 p.7",
+      "top1": "R156 p.6",
+      "rank": 2,
+      "cited": true,
+      "latency_ms": 1.0,
+      "answer": "The process they will use to ensure that software updates will be protected to reasonably prevent manipulation before the update process is initiated; (R156 p.6) The authenticity and integrity of software updates shall be protected to reasonably prevent their compromise and reasonably prevent invalid updates. (R156 p.7) The update processes used are protected to reasonably prevent them being compromised, including development of the update delivery system; (R156 p.6)"
+    },
+    {
+      "id": "q29",
+      "question": "What information must be kept about initial and updated software versions?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.5",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.9,
+      "answer": "A process whereby information regarding all initial and updated software versions, including integrity validation data, and relevant hardware components of a type approved system can be uniquely identified; (R156 p.5) This shall include the ability to update information regarding the software versions and their integrity validation data of all relevant software for each RXSWIN; (R156 p.5) This shall include information of the software versions and their integrity validation data for all relevant software for each RXSWIN. (R156 p.6)"
+    },
+    {
+      "id": "q30",
+      "question": "How must software version information be handled for each RXSWIN?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.5",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 2.4,
+      "answer": "This shall include the ability to update information regarding the software versions and their integrity validation data of all relevant software for each RXSWIN; (R156 p.5) This shall include information of the software versions and their integrity validation data for all relevant software for each RXSWIN. (R156 p.6) Information about how the failure warning signal status and the confirmation of the valid software version related ACSF performance can be checked via the use of an electronic communication interface. (R079 p.34)"
+    },
+    {
+      "id": "q31",
+      "question": "What is an emergency manoeuvre?",
+      "expected": "R157 p.4",
+      "top1": "R157 p.16",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 0.6,
+      "answer": "An Emergency Manoeuvre shall be carried out in case of an imminent collision risk. (R157 p.16) Any longitudinal deceleration demand of more than 5.0 m/s\u00b2 of the system shall be considered to be an emergency manoeuvre. (R157 p.16) An emergency manoeuvre shall not be terminated, unless the imminent collision risk disappeared, or the driver deactivated the system. (R157 p.16)"
+    },
+    {
+      "id": "q32",
+      "question": "When must an emergency manoeuvre be carried out?",
+      "expected": "R157 p.16",
+      "top1": "R157 p.16",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.1,
+      "answer": "An Emergency Manoeuvre shall be carried out in case of an imminent collision risk. (R157 p.16) If failures are affecting the braking or steering performance of the system, the manoeuvre shall be carried out with consideration for the remaining performance. (R157 p.16) The capabilities of the system shall be demonstrated in the assessment carried out under Annex 4. (R157 p.16)"
+    },
+    {
+      "id": "q33",
+      "question": "When may an emergency manoeuvre be terminated?",
+      "expected": "R157 p.16",
+      "top1": "R157 p.16",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 0.7,
+      "answer": "An emergency manoeuvre shall not be terminated, unless the imminent collision risk disappeared, or the driver deactivated the system. (R157 p.16) After an emergency manoeuvre is terminated the system shall continue to operate. (R157 p.16) An Emergency Manoeuvre shall be carried out in case of an imminent collision risk. (R157 p.16)"
+    },
+    {
+      "id": "q34",
+      "question": "What must the system do if an emergency manoeuvre leaves the vehicle at standstill?",
+      "expected": "R157 p.17",
+      "top1": "R157 p.17",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 4.0,
+      "answer": "If the emergency manoeuvre results in the vehicle being at standstill, the signal to activate the hazard warning lights shall be generated. (R157 p.17) If utilising an evasive lane crossing as part of an emergency manoeuvre, the ALKS shall ensure that it is at least as safe to the vehicle occupants and other road users as avoiding the imminent collision risk by braking. (R157 p.17) Any longitudinal deceleration demand of more than 5.0 m/s\u00b2 of the system shall be considered to be an emergency manoeuvre. (R157 p.16)"
+    },
+    {
+      "id": "q35",
+      "question": "What is an evasive lane crossing?",
+      "expected": "R157 p.6",
+      "top1": "R157 p.17",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 1.0,
+      "answer": "The system shall not cause a collision with another vehicle or road user in the predicted path of the vehicle when performing an evasive lane crossing. (R157 p.17) The vehicle shall only perform an evasive lane crossing if another vehicle in the evading lane is not forced to unmanageably decelerate due to that manoeuvre. (R157 p.17) The vehicle shall aim to return to its original lane of travel once the situation that required the evasive lane crossing has passed. (R157 p.17)"
+    },
+    {
+      "id": "q36",
+      "question": "What must the AEBS do if the driver does not respond to the warning?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.2",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.5,
+      "answer": "The system shall automatically detect an imminent forward collision, provide the driver with an appropriate warning and activate the vehicle braking system to decelerate the vehicle with the purpose of avoiding or mitigating the severity of a collision in the event that the driver does not respond to the warning. (R152 p.2) A constant optical warning signal shall inform the driver that the AEBS function has been deactivated. (R152 p.14) braking demand, warning timing) adapted without indication to the driver, as long as it remains ensured that the vehicle provides at least the same collision avoidance capabilities as the AEBS function during manual operation. (R152 p.14)"
+    },
+    {
+      "id": "q37",
+      "question": "What is a pedestrian target?",
+      "expected": "R152 p.3",
+      "top1": "R152 p.18",
+      "rank": 3,
+      "cited": false,
+      "latency_ms": 0.5,
+      "answer": "The pedestrian target shall travel in a straight line perpendicular to the subject vehicle\u2019s direction of travel at a constant speed of 5 km/h \u00b1 0.2 km/h, starting not before the functional part of the test has started. (R152 p.18) The pedestrian target\u2019s positioning shall be coordinated with the subject vehicle in such a way that the impact point of the pedestrian target on the front of the subject vehicle is on the longitudinal centreline of the subject vehicle. (R152 p.18) Subject vehicle test speed for M1 category in pedestrian target scenario Maximum mass Mass in running order Tolerance 20 20 +2/-0 40 42 +0/-2 60 60 +0/-2 All values in km/h Subject vehicle test speed for N1 category in pedestrian target scenario Maximum mass Mass in running order Tolerance 20 20 +2/-0 38 42 +0/-2 60 60 +0/-2 All values in km/h The test prescribed above shall be carried out with a child pedestrian \"soft target\" defined in 6.3.2. (R152 p.19)"
+    },
+    {
+      "id": "q38",
+      "question": "What warning must be given when the AEBS fails?",
+      "expected": "R152 p.6",
+      "top1": "R152 p.14",
+      "rank": 2,
+      "cited": true,
+      "latency_ms": 1.2,
+      "answer": "A deactivation warning, if the vehicle is equipped with a means to deactivate the AEBS, shall be given when the system is deactivated. (R152 p.6) A constant optical warning signal shall inform the driver that the AEBS function has been deactivated. (R152 p.14) braking demand, warning timing) adapted without indication to the driver, as long as it remains ensured that the vehicle provides at least the same collision avoidance capabilities as the AEBS function during manual operation. (R152 p.14)"
+    },
+    {
+      "id": "q39",
+      "question": "What should real-world conditions not cause in an AEBS?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.14",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 1.2,
+      "answer": "When the vehicle is equipped with a means to automatically deactivate the AEBS function, for instance in situations such as off-road use, being towed, being operated on a dynamometer, being operated in a washing plant, the following conditions shall apply as appropriate: (R152 p.14) The AEBS function shall be automatically reactivated as soon as the conditions that led to the automatic deactivation are not present anymore. (R152 p.14)"
+    },
+    {
+      "id": "q40",
+      "question": "For which collision scenarios can an AEBS be approved?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.2",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.1,
+      "answer": "rties from mandating the fitting of AEBS designed to avoid collision either with cars or pedestrians or both approved in accordance to this Regulation. (R152 p.2) It shall not prevent contracting parties from mandating the fitting of AEBS designed to avoid collision either with cars or pedestrians or both approved in accordance to this Regulation. (R152 p.2) \"Advanced Emergency Braking System (AEBS)\" means a system which can automatically detect an imminent forward collision and activate the vehicle braking system to decelerate the vehicle with the purpose of avoiding or mitigating a collision. (R152 p.2)"
+    },
+    {
+      "id": "q41",
+      "question": "What is ACSF of Category B2?",
+      "expected": "R079 p.4",
+      "top1": "R079 p.26",
+      "rank": 2,
+      "cited": true,
+      "latency_ms": 0.7,
+      "answer": "(Reserved for ACSF of Category B2) 5.6.4. (R079 p.26) \"ACSF of Category B2\" means a function which is initiated/activated by the driver and which keeps the vehicle within its lane by influencing the lateral movement of the vehicle for extended periods without further driver command/confirmation EN OJ L, 10.1.2025 4/83 ELI: (R079 p.4) (Reserved for ACSF of Category B2) OJ L, 10.1.2025 EN ELI: (R079 p.67)"
+    },
+    {
+      "id": "q42",
+      "question": "When does a lane change procedure start?",
+      "expected": "R079 p.7",
+      "top1": "R079 p.28",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 1.5,
+      "answer": "ge procedure requires, and shall start immediately after, a manual activation by the driver of the direction indicator to the intended side for the lane change. (R079 p.28) The lateral movement of the vehicle towards the intended lane shall not start earlier than 1.0 second after the start of the lane change procedure. (R079 p.28) If, after a period of no longer than 3s after the initiation of the lane change procedure and before the start of the lane change manoeuvre, the driver is not holding the steering control, an optical warning signal shall be provided. (R079 p.28)"
+    },
+    {
+      "id": "q43",
+      "question": "What is a lane change manoeuvre?",
+      "expected": "R079 p.7",
+      "top1": "R079 p.28",
+      "rank": null,
+      "cited": false,
+      "latency_ms": 1.0,
+      "answer": "When the lane change procedure starts, the ACSF of Category B1 shall be suspended and the ACSF of Category C shall carry on the lane keeping function of ACSF of category B1, until the lane change manoeuvre starts. (R079 p.28) Additionally, the lateral movement to approach the lane marking and the lateral movement necessary to complete the lane change manoeuvre, shall be completed as one continuous movement. (R079 p.28) The lane change manoeuvre shall be initiated either automatically or by a second deliberate action of the driver. (R079 p.28)"
+    },
+    {
+      "id": "q44",
+      "question": "How must a CSF intervention be indicated to the driver?",
+      "expected": "R079 p.11",
+      "top1": "R079 p.11",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.7,
+      "answer": "Every CSF intervention shall immediately be indicated to the driver by an optical warning signal which is displayed for at least 1 s or as long as the intervention exists, whichever is longer. (R079 p.11) The vehicle shall be driven such that it attempts to leave the lane and causes CSF intervention. (R079 p.64) During the intervention, the driver shall apply a force on the steering control to override the intervention. (R079 p.64)"
+    },
+    {
+      "id": "q45",
+      "question": "When must an acoustic warning be provided during a steering intervention?",
+      "expected": "R079 p.12",
+      "top1": "R079 p.12",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 2.3,
+      "answer": "hin a rolling interval of 180 seconds and in the absence of a steering input by the driver during the intervention, an acoustic warning signal shall be provided by the system during the second and any further intervention within a rolling interval of 180 seconds. (R079 p.12) In the case of two or more consecutive interventions within a rolling interval of 180 seconds and in the absence of a steering input by the driver during the intervention, an acoustic warning signal shall be provided (R079 p.12) (a) 10 s for vehicles of category M1 and N1, or (b) 30 s for vehicles of category M2, M3 and N2, N3, an acoustic warning signal shall be provided until the end of the intervention. (R079 p.12)"
+    },
+    {
+      "id": "q46",
+      "question": "How must application of the parking brake be indicated?",
+      "expected": "R13H p.8",
+      "top1": "R13H p.13",
+      "rank": 3,
+      "cited": true,
+      "latency_ms": 1.4,
+      "answer": "Application of the parking brake shall also be indicated to the driver. (R13H p.8) Where actuation of the parking brake is normally indicated by a separate red warning signal, satisfying all the requirements of paragraph 5.2.21.2. (R13H p.13) The mean fully developed deceleration on application of the control of the parking brake system and the deceleration (R13H p.29)"
+    },
+    {
+      "id": "q47",
+      "question": "When is automatic actuation of the parking brake allowed?",
+      "expected": "R13H p.12",
+      "top1": "R13H p.12",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.1,
+      "answer": "Alternatively, in this case, an automatic actuation of the parking brake is allowed when the vehicle is stationary, provided that the above performance is achieved and, once applied, the parking brake remains engaged independently of the status of the ignition (start) switch. (R13H p.12) This acoustic device may be rendered inoperative while the parking brake is applied and/or, at the choice of the manufacturer, in the case of automatic transmission the selector is in the \u2018Park\u2019 position. (R13H p.11) Where actuation of the parking brake is normally indicated by a separate red warning signal, satisfying all the requirements of paragraph 5.2.21.2. (R13H p.13)"
+    },
+    {
+      "id": "q48",
+      "question": "What happens to the parking brake once it is applied?",
+      "expected": "R13H p.12",
+      "top1": "R13H p.12",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 1.5,
+      "answer": "Alternatively, in this case, an automatic actuation of the parking brake is allowed when the vehicle is stationary, provided that the above performance is achieved and, once applied, the parking brake remains engaged independently of the status of the ignition (start) switch. (R13H p.12) However, if the parking braking system detects correct clamping of the parking brake, the flashing of the red warning signal may be suppressed and the non-flashing red signal shall be used to indicate \u2018parking brake applied\u2019. (R13H p.13) This requirement shall not apply to a parking brake control when it is mechanically locked in an applied position; (R13H p.7)"
+    },
+    {
+      "id": "q49",
+      "question": "What may happen to the acoustic device while the parking brake is applied?",
+      "expected": "R13H p.11",
+      "top1": "R13H p.11",
+      "rank": 1,
+      "cited": true,
+      "latency_ms": 2.2,
+      "answer": "This acoustic device may be rendered inoperative while the parking brake is applied and/or, at the choice of the manufacturer, in the case of automatic transmission the selector is in the \u2018Park\u2019 position. (R13H p.11) In addition, if the muscular effort applied by the driver to the parking braking system is reinforced by a servo device, the actuation of parking braking shall be ensured in the event of a failure of the servo device, if necessary by using a reserve of energy independent of that normally supplying the servo device. (R13H p.11) However, if the parking braking system detects correct clamping of the parking brake, the flashing of the red warning signal may be suppressed and the non-flashing red signal shall be used to indicate \u2018parking brake applied\u2019. (R13H p.13)"
+    },
+    {
+      "id": "q50",
+      "question": "What does distribution of mass among the axles mean?",
+      "expected": "R13H p.4",
+      "top1": "R13H p.25",
+      "rank": 2,
+      "cited": true,
+      "latency_ms": 1.2,
+      "answer": "The vehicle shall be laden, the distribution of its mass among the axles being that stated by the manu\u00ad facturer; (R13H p.25) where provision is made for several arrangements of the load on the axles the distribution of the maximum mass among the axles shall be such that the mass on each axle is proportional to the maximum permissible mass for each axle; (R13H p.25) \u2018The distribution of mass among the axles\u2019 means the distribution of the effect of the gravity on the mass of the vehicle and/or its contents among the axles. (R13H p.4)"
     }
   ]
 }

@@ -18,3 +18,33 @@
 {"id": "q18", "doc": "R13H", "page": 28, "question": "What are the Type-0 test conditions for the service braking system?", "evidence": "The service brakes shall be tested under the conditions shown in the following table"}
 {"id": "q19", "doc": "R13H", "page": 6, "question": "What must the secondary braking system be able to do?", "evidence": "The secondary braking system shall make it possible by application of the service brake control"}
 {"id": "q20", "doc": "R13H", "page": 29, "question": "What stopping distance must the secondary braking system achieve from 100 km/h?", "evidence": "The performance of the secondary braking system shall be tested by the Type-0 test"}
+{"id": "q21", "doc": "R155", "page": 2, "question": "What does risk assessment mean in the cyber security regulation?", "evidence": "means the overall process of finding, recognizing and describing risks"}
+{"id": "q22", "doc": "R155", "page": 8, "question": "What must the vehicle manufacturer identify and manage for the vehicle type being approved?", "evidence": "shall identify and manage, for the vehicle type being approved, supplier-related risks"}
+{"id": "q23", "doc": "R155", "page": 4, "question": "Who must have cybersecurity skills and automotive risk assessment knowledge?", "evidence": "Competent personnel with appropriate cybersecurity skills"}
+{"id": "q24", "doc": "R155", "page": 7, "question": "What must the manufacturer's processes ensure about the risk assessment over time?", "evidence": "The processes used for ensuring that the risk assessment is kept current"}
+{"id": "q25", "doc": "R155", "page": 4, "question": "What documentation supports the risk assessment for the vehicle type?", "evidence": "mitigations applied to the vehicle type, including design information supporting the risk assessment"}
+{"id": "q26", "doc": "R156", "page": 2, "question": "What is an over-the-air update?", "evidence": "means any method of making data transfers wirelessly"}
+{"id": "q27", "doc": "R156", "page": 2, "question": "What is integrity validation data?", "evidence": "means a representation of digital data, against which comparisons can be made"}
+{"id": "q28", "doc": "R156", "page": 7, "question": "What must be protected to prevent software updates from being compromised?", "evidence": "The authenticity and integrity of software updates shall be protected"}
+{"id": "q29", "doc": "R156", "page": 5, "question": "What information must be kept about initial and updated software versions?", "evidence": "information regarding all initial and updated software versions, including integrity validation"}
+{"id": "q30", "doc": "R156", "page": 5, "question": "How must software version information be handled for each RXSWIN?", "evidence": "the ability to update information regarding the software versions and their integrity validation data of all relevant software for each RXSWIN"}
+{"id": "q31", "doc": "R157", "page": 4, "question": "What is an emergency manoeuvre?", "evidence": "is a manoeuvre performed by the system in"}
+{"id": "q32", "doc": "R157", "page": 16, "question": "When must an emergency manoeuvre be carried out?", "evidence": "An Emergency Manoeuvre shall be carried out in case of an imminent collision"}
+{"id": "q33", "doc": "R157", "page": 16, "question": "When may an emergency manoeuvre be terminated?", "evidence": "An emergency manoeuvre shall not be terminated, unless the imminent"}
+{"id": "q34", "doc": "R157", "page": 17, "question": "What must the system do if an emergency manoeuvre leaves the vehicle at standstill?", "evidence": "If the emergency manoeuvre results in the vehicle being at standstill"}
+{"id": "q35", "doc": "R157", "page": 6, "question": "What is an evasive lane crossing?", "evidence": "is an emergency manoeuvre that results in the"}
+{"id": "q36", "doc": "R152", "page": 2, "question": "What must the AEBS do if the driver does not respond to the warning?", "evidence": "collision in the event that the driver does not respond to the warning"}
+{"id": "q37", "doc": "R152", "page": 3, "question": "What is a pedestrian target?", "evidence": "means a soft target that represents a pedestrian"}
+{"id": "q38", "doc": "R152", "page": 6, "question": "What warning must be given when the AEBS fails?", "evidence": "A failure warning when there is a failure in the AEBS"}
+{"id": "q39", "doc": "R152", "page": 2, "question": "What should real-world conditions not cause in an AEBS?", "evidence": "Actual conditions and features in the real world should not result in false warnings"}
+{"id": "q40", "doc": "R152", "page": 2, "question": "For which collision scenarios can an AEBS be approved?", "evidence": "approval for an AEBS designed to avoid collision either with cars or pedestrians"}
+{"id": "q41", "doc": "R079", "page": 4, "question": "What is ACSF of Category B2?", "evidence": "means a function which is initiated/activated by the driver and which keeps the vehicle"}
+{"id": "q42", "doc": "R079", "page": 7, "question": "When does a lane change procedure start?", "evidence": "starts when the direction indicator lamps are activated"}
+{"id": "q43", "doc": "R079", "page": 7, "question": "What is a lane change manoeuvre?", "evidence": "is part of the Lane Change Procedure and"}
+{"id": "q44", "doc": "R079", "page": 11, "question": "How must a CSF intervention be indicated to the driver?", "evidence": "Every CSF intervention shall immediately be indicated to the driver by an optical warning signal"}
+{"id": "q45", "doc": "R079", "page": 12, "question": "When must an acoustic warning be provided during a steering intervention?", "evidence": "absence of a steering input by the driver during the intervention, an acoustic warning signal shall be provided"}
+{"id": "q46", "doc": "R13H", "page": 8, "question": "How must application of the parking brake be indicated?", "evidence": "Application of the parking brake shall also be indicated to the driver"}
+{"id": "q47", "doc": "R13H", "page": 12, "question": "When is automatic actuation of the parking brake allowed?", "evidence": "automatic actuation of the parking brake is allowed when the vehicle is stationary"}
+{"id": "q48", "doc": "R13H", "page": 12, "question": "What happens to the parking brake once it is applied?", "evidence": "the parking brake remains engaged independently of the status"}
+{"id": "q49", "doc": "R13H", "page": 11, "question": "What may happen to the acoustic device while the parking brake is applied?", "evidence": "This acoustic device may be rendered inoperative while the parking brake is applied"}
+{"id": "q50", "doc": "R13H", "page": 4, "question": "What does distribution of mass among the axles mean?", "evidence": "means the distribution of the effect of the gravity on the mass of the"}
