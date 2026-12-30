@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-30T21:46:25+00:00",
+  "built_at": "2026-12-30T23:03:49+00:00",
   "backend": "lexical",
   "has_vectors": false,
   "embed_model": null,
   "chunk_chars": 1100,
   "chunk_overlap": 160,
-  "chunks": 834
+  "chunks": 921
 }

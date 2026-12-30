@@ -5,11 +5,11 @@
 {"id": "q05", "doc": "R156", "page": 2, "question": "What is a Software Update Management System (SUMS)?", "evidence": "means a systematic approach defining organizational processes"}
 {"id": "q06", "doc": "R156", "page": 2, "question": "What is the RX Software Identification Number (RXSWIN)?", "evidence": "RX Software Identification Number"}
 {"id": "q07", "doc": "R156", "page": 5, "question": "How must the vehicle user be able to learn about software updates?", "evidence": "A process whereby the vehicle user is able to be informed about updates"}
-{"id": "q08", "doc": "R157", "page": 2, "question": "What is a transition demand?", "evidence": "is a logical and intuitive procedure to transfer the Dynamic Driving Task"}
-{"id": "q09", "doc": "R157", "page": 6, "question": "What is the maximum speed at which the ALKS is permitted to operate?", "evidence": "The maximum speed up to which the system is permitted to operate is 60 km/h"}
-{"id": "q10", "doc": "R157", "page": 6, "question": "What must the system do if the driver does not resume control during the transition phase?", "evidence": "If the driver fails to resume control of the DDT during the transition phase"}
-{"id": "q11", "doc": "R157", "page": 3, "question": "What is a Minimum Risk Manoeuvre?", "evidence": "means a procedure aimed at minimising risks in traffic"}
-{"id": "q12", "doc": "R157", "page": 11, "question": "When must a transition demand be initiated if the driver availability warning continues?", "evidence": "if this warning continues for 15s"}
+{"id": "q08", "doc": "R157", "page": 4, "question": "What is a transition demand?", "evidence": "is a logical and intuitive procedure to transfer the Dynamic Driving Task"}
+{"id": "q09", "doc": "R157", "page": 10, "question": "What is the maximum speed at which the ALKS is permitted to operate?", "evidence": "The maximum speed up to which the system is permitted to operate is 130 km/h"}
+{"id": "q10", "doc": "R157", "page": 8, "question": "What must the system do if the driver does not resume control during the transition phase?", "evidence": "If the driver fails to resume control of the DDT during the transition phase"}
+{"id": "q11", "doc": "R157", "page": 4, "question": "What is a Minimum Risk Manoeuvre?", "evidence": "means a procedure aimed at minimising risks in traffic"}
+{"id": "q12", "doc": "R157", "page": 19, "question": "When must a transition demand be initiated if the driver availability warning continues?", "evidence": "if this warning continues for 15s"}
 {"id": "q13", "doc": "R152", "page": 7, "question": "Within which speed range must the AEBS be active?", "evidence": "between 10 km/h and 60 km/h"}
 {"id": "q14", "doc": "R152", "page": 7, "question": "What braking demand must the AEBS make when an imminent collision is detected?", "evidence": "there shall be a braking demand of at least 5.0 m/s2"}
 {"id": "q15", "doc": "R152", "page": 2, "question": "What is a collision warning?", "evidence": "means a warning emitted by the AEBS to the driver"}

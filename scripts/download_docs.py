@@ -20,9 +20,18 @@ def main() -> None:
         if target.exists() and target.stat().st_size > 10_000:
             print(f"{doc['id']}: already there ({target.stat().st_size // 1024} KB)")
             continue
-        req = urllib.request.Request(doc["url"], headers={"Accept": "*/*", "User-Agent": "unece-rag-demo/1.0"})
-        with urllib.request.urlopen(req, timeout=180) as resp, open(target, "wb") as fh:
-            fh.write(resp.read())
+        urls = [doc["url"]] + ([doc["mirror_url"]] if doc.get("mirror_url") else [])
+        last_error = None
+        for url in urls:
+            try:
+                req = urllib.request.Request(url, headers={"Accept": "*/*", "User-Agent": "unece-rag-demo/1.0"})
+                with urllib.request.urlopen(req, timeout=180) as resp, open(target, "wb") as fh:
+                    fh.write(resp.read())
+                break
+            except Exception as error:  # the UNECE site blocks scripted downloads
+                last_error = error
+        else:
+            raise SystemExit(f"could not download {doc['id']}: {last_error}")
         print(f"{doc['id']}: {target.stat().st_size // 1024} KB -> {target}")
 
 

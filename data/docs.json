@@ -17,11 +17,12 @@
   },
   {
     "id": "R157",
-    "title": "UN Regulation No 157 - Automated Lane Keeping Systems (ALKS)",
-    "oj": "OJ L 82, 9.3.2021, p. 75",
-    "celex": "42021X0389",
+    "title": "UN Regulation No 157 - Automated Lane Keeping Systems (ALKS), 01 series as amended",
+    "oj": "UNECE ECE/TRANS/505/Rev.3/Add.156/Amend.4, 3.3.2023 (01 series in force since 4.1.2023)",
+    "celex": "",
     "pdf": "R157.pdf",
-    "url": "https://publications.europa.eu/resource/cellar/36fd3041-807a-11eb-9ac9-01aa75ed71a1.0006.01/DOC_1"
+    "url": "https://unece.org/sites/default/files/2023-12/R157am4e.pdf",
+    "mirror_url": "https://www.marklines.com/statics/unece/pdf_202311/R157am4e.pdf"
   },
   {
     "id": "R152",
