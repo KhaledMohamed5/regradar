@@ -3,11 +3,11 @@
     "backend": "lexical",
     "k": 4,
     "questions": 20,
-    "hit_at_1": "11/20",
+    "hit_at_1": "10/20",
     "hit_at_k": "17/20",
-    "mrr": 0.658,
+    "mrr": 0.633,
     "citation_accuracy": "14/20",
-    "hit_at_1_pct": 55.0,
+    "hit_at_1_pct": 50.0,
     "hit_at_k_pct": 85.0,
     "citation_accuracy_pct": 70.0
   },
@@ -19,7 +19,7 @@
       "top1": "R155 p.7",
       "rank": 1,
       "cited": true,
-      "answer": "The vehicle manufacturer shall demonstrate that the processes used within their Cybersecurity Management System will ensure that the monitoring referred to in paragraph 7.2.2.2(g) shall be continual. (R155 p.7) (a) Include vehicles after first registration in the monitoring; (R155 p.7) The vehicle manufacturer may obtain a new vehicle approval for the purpose of differentiating software versions intended to be used on vehicles already registered in the market from the software versions that are used on new vehicles. (R157 p.18)"
+      "answer": "The vehicle manufacturer shall demonstrate that the processes used within their Cybersecurity Management System will ensure that the monitoring referred to in paragraph 7.2.2.2(g) shall be continual. (R155 p.7) (a) Include vehicles after first registration in the monitoring; (R155 p.7) The vehicle manufacturer may obtain a new vehicle approval for the purpose of differentiating software versions intended to be used on vehicles already registered in the market from the software versions that are used on new vehicles. (R157 p.30)"
     },
     {
       "id": "q02",
@@ -37,7 +37,7 @@
       "top1": "R152 p.4",
       "rank": 3,
       "cited": false,
-      "answer": "The application for approval of a vehicle type with regard to the AEBS shall be submitted by the vehicle manufacturer or by his authorised representative. (R152 p.4) The application for approval of a vehicle type with regard to the ALKS shall be submitted by the vehicle manufacturer or by the manufacturer\u2019s authorized representative. (R157 p.4) The application for approval of a vehicle type with regard to braking shall be submitted by the vehicle manufacturer or by his duly accredited representative. (R13H p.5)"
+      "answer": "The application for approval of a vehicle type with regard to the AEBS shall be submitted by the vehicle manufacturer or by his authorised representative. (R152 p.4) The application for approval of a vehicle type with regard to the ALKS shall be submitted by the vehicle manufacturer or by the manufacturer\u2019s authorized representative. (R157 p.7) The application for approval of a vehicle type with regard to braking shall be submitted by the vehicle manufacturer or by his duly accredited representative. (R13H p.5)"
     },
     {
       "id": "q04",
@@ -55,7 +55,7 @@
       "top1": "R156 p.2",
       "rank": 1,
       "cited": true,
-      "answer": "\u2018Software Update Management System (SUMS)\u2019 means a systematic approach defining organizational processes and procedures to comply with the requirements for delivery of software updates according to this Regulation. (R156 p.2) The Approval Authority which has granted the Certificate of Compliance for Software Update Management System may at any time verify its continued compliance. (R156 p.4) The Certificate of Compliance for Software Update Management System may be withdrawn if the requirements laid down in this Regulation are no longer met. (R156 p.4)"
+      "answer": "\u2018Software Update Management System (SUMS)\u2019 means a systematic approach defining organizational processes and procedures to comply with the requirements for delivery of software updates according to this Regulation. (R156 p.2) Software update and software updates management system If the system permits software updates, the effectiveness of the software update procedures and processes shall be demonstrated by compliance with UN Regulation No. (R157 p.29) 156 (Software Update and Software Update Management System). (R157 p.29)"
     },
     {
       "id": "q06",
@@ -64,7 +64,7 @@
       "top1": "R156 p.2",
       "rank": 1,
       "cited": true,
-      "answer": "\u2018RX Software Identification Number (RXSWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the Regulation No X type approval relevant characteristics of the vehicle. (R156 p.2) \u2018R157 Software Identification Number (R157 SWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the UN Regulation No 157 type approval relevant characteristics of the vehicle. (R157 p.4) Documentation describing the configuration of any relevant type approved systems before and after an update, this shall include unique identification for the type approved system\u2019s hardware and software (including software versions) and any relevant vehicle or system parameters; (R156 p.6)"
+      "answer": "\u2018RX Software Identification Number (RXSWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the Regulation No X type approval relevant characteristics of the vehicle. (R156 p.2) \"R157 Software Identification Number (R157SWIN)\" means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the electronic control system contributing to the UN Regulation No. (R157 p.5) Documentation describing the configuration of any relevant type approved systems before and after an update, this shall include unique identification for the type approved system\u2019s hardware and software (including software versions) and any relevant vehicle or system parameters; (R156 p.6)"
     },
     {
       "id": "q07",
@@ -78,47 +78,47 @@
     {
       "id": "q08",
       "question": "What is a transition demand?",
-      "expected": "R157 p.2",
-      "top1": "R157 p.9",
+      "expected": "R157 p.4",
+      "top1": "R157 p.79",
       "rank": null,
       "cited": false,
-      "answer": "During the transition phase, the transition demand shall be escalated latest after 4 s after the start of the transition demand. (R157 p.9) A transition demand shall only be terminated once the system is deactivated or a minimum risk manoeuvre has started. (R157 p.9) In case the driver is not responding to a transition demand by deactivating the system (either as described in paragraph 6.2.4 or 6.2.5), a minimum risk manoeuvre shall be started, earliest 10 s after the start of the transition demand. (R157 p.9)"
+      "answer": "System behaviour during a MRM (a) Termination only upon driver take over or standstill (b) Activation of hazard warning lights when reaching standstill (c) Re-activation disabled if MRM was triggered Transition demand & behaviour/escalation Initiation of an MRM after Transition Demand Events leading to a Transition Demand (a) Planned transition (b) Unplanned transition Transition demand when driver not present or unbuckled Transition Demand in case of Failure 5.1.1.1. (R157 p.79) System reaction in case of a collision which results in a transition demand 5.3. (R157 p.79) During the transition phase, the transition demand shall be escalated latest after 4 s after the start of the transition demand. (R157 p.18)"
     },
     {
       "id": "q09",
       "question": "What is the maximum speed at which the ALKS is permitted to operate?",
-      "expected": "R157 p.6",
-      "top1": "R157 p.6",
+      "expected": "R157 p.10",
+      "top1": "R157 p.10",
       "rank": 1,
       "cited": true,
-      "answer": "The maximum speed up to which the system is permitted to operate is 60 km/h. (R157 p.6) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6) While the ALKS vehicle is not at standstill, the system shall adapt the speed to adjust the distance to a vehicle in front in the same lane to be equal or greater than the minimum following distance. (R157 p.6)"
+      "answer": "The maximum speed up to which the system is permitted to operate is 130 km/h. (R157 p.10) A specified maximum speed of more than 60 km/h shall be permitted only if the ALKS is capable of performing an MRM lane change according to paragraph 5.2.6. (R157 p.10) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6)"
     },
     {
       "id": "q10",
       "question": "What must the system do if the driver does not resume control during the transition phase?",
-      "expected": "R157 p.6",
-      "top1": "R157 p.9",
+      "expected": "R157 p.8",
+      "top1": "R157 p.17",
       "rank": 2,
       "cited": true,
-      "answer": "If the driver fails to resume control of the DDT during the transition phase, the system shall perform a minimum risk manoeuvre. (R157 p.6) During the transition phase and the Minimum Risk Manoeuvre, the system shall instruct the driver in an intuitive and unambiguous way to take over manual control of the vehicle. (R157 p.15) Transition demand and system operation during transition phase The fulfilment of the provisions of this paragraph shall be demonstrated by the manufacturer to the technical service during the inspection of the safety approach as part of the assessment to Annex 4 (in particular for conditions not tested under Annex 5) and according to the relevant tests in Annex 5. (R157 p.9)"
+      "answer": "If the driver fails to resume control of the DDT during the transition phase, the system shall perform a minimum risk manoeuvre. (R157 p.8) During the transition phase and the MRM, the system shall instruct the driver in an intuitive and unambiguous way to take over manual control of the vehicle. (R157 p.23) In case of a planned event that would prevent the ALKS from continuing the operation, a transition demand shall be given early enough to ensure the minimal risk manoeuvre, in case the driver would not resume control, would bring the vehicle to standstill before the planned event occurs. (R157 p.17)"
     },
     {
       "id": "q11",
       "question": "What is a Minimum Risk Manoeuvre?",
-      "expected": "R157 p.3",
-      "top1": "R157 p.10",
+      "expected": "R157 p.4",
+      "top1": "R157 p.18",
       "rank": null,
       "cited": false,
-      "answer": "During the minimum risk manoeuvre the vehicle shall be slowed down inside the lane or, in case the lane markings are not visible, remain on an appropriate trajectory taking into account surrounding traffic and road infrastructure, with an aim of achieving a deceleration demand not greater than 4,0 m/s2. (R157 p.10) Additionally, the signal to activate the hazard warning lights shall be generated with the start of the minimum risk manoeuvre. (R157 p.10) The minimum risk manoeuvre shall bring the vehicle to standstill unless the system is deactivated by the driver during the manoeuvre. (R157 p.10)"
+      "answer": "e generated with the start of the minimum risk manoeuvre but suspended during a LCP. (R157 p.18) A minimum risk manoeuvre shall only be terminated once the system is deactivated or the system has brought the vehicle to a standstill. (R157 p.18) The system shall be deactivated at the end of any minimum risk manoeuvre. (R157 p.18)"
     },
     {
       "id": "q12",
       "question": "When must a transition demand be initiated if the driver availability warning continues?",
-      "expected": "R157 p.11",
-      "top1": "R157 p.11",
+      "expected": "R157 p.19",
+      "top1": "R157 p.19",
       "rank": 1,
       "cited": true,
-      "answer": "As soon as the driver is deemed to be unavailable, or fewer than two availability criteria can be monitored, the system shall immediately provide a distinctive warning until appropriate actions of the driver are detected or until a transition demand is initiated. (R157 p.11) At the latest, a transition demand shall be initiated according to paragraph 5.4 if this warning continues for 15s. (R157 p.11) Driver presence A transition demand shall be initiated according to paragraph 5.4 if any of the following conditions is met: (R157 p.10)"
+      "answer": "As soon as the driver is deemed to be unavailable, or fewer than two availability criteria can be monitored, the system shall immediately provide a distinctive warning until appropriate actions of the driver are detected or until a transition demand is initiated. (R157 p.19) 6.1.2 Driver presence A transition demand shall be initiated according to paragraph 5.4. (R157 p.19) Driver availability The system shall detect if the driver is available and in an appropriate driving position to respond to a transition demand by monitoring the driver. (R157 p.19)"
     },
     {
       "id": "q13",
@@ -151,10 +151,10 @@
       "id": "q16",
       "question": "What is an Emergency Steering Function (ESF)?",
       "expected": "R079 p.5",
-      "top1": "R079 p.5",
-      "rank": 1,
+      "top1": "R157 p.21",
+      "rank": 2,
       "cited": true,
-      "answer": "\"Emergency Steering Function (ESF)\" means a control function which can automatically detect a potential collision and automatically activate the vehicle steering system for a limited duration, to steer the vehicle with the purpose of avoiding or mitigating a collision, with: (R079 p.5) Advanced Emergency Braking System (AEBS), Electronic Stability Control (ESC), Brake Assist System (BAS) or Emergency Steering Function (ESF)) shall not be deactivated in case of deactivation of ALKS. (R157 p.13) \"Risk Mitigation Function (RMF)\" means an emergency function which can, in the event the driver becomes unresponsive, automatically activate the vehicle steering system for a limited duration to steer the vehicle with the purpose of bringing the vehicle to a safe stop within a target stop area. (R079 p.5)"
+      "answer": "Advanced Emergency Braking System (AEBS), Electronic Stability Control (ESC), Brake Assist System (BAS) or Emergency Steering Function (ESF)) shall not be deactivated in case of deactivation of ALKS. (R157 p.21) \"Emergency Steering Function (ESF)\" means a control function which can automatically detect a potential collision and automatically activate the vehicle steering system for a limited duration, to steer the vehicle with the purpose of avoiding or mitigating a collision, with: (R079 p.5) \"Risk Mitigation Function (RMF)\" means an emergency function which can, in the event the driver becomes unresponsive, automatically activate the vehicle steering system for a limited duration to steer the vehicle with the purpose of bringing the vehicle to a safe stop within a target stop area. (R079 p.5)"
     },
     {
       "id": "q17",

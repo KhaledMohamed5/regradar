@@ -4,13 +4,13 @@ $ curl -s -X POST http://localhost:8000/ask \
 
 {
   "question": "What is the maximum speed at which the ALKS is permitted to operate?",
-  "answer": "The maximum speed up to which the system is permitted to operate is 60 km/h. (R157 p.6) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6) While the ALKS vehicle is not at standstill, the system shall adapt the speed to adjust the distance to a vehicle in front in the same lane to be equal or greater than the minimum following distance. (R157 p.6)",
+  "answer": "The maximum speed up to which the system is permitted to operate is 130 km/h. (R157 p.10) A specified maximum speed of more than 60 km/h shall be permitted only if the ALKS is capable of performing an MRM lane change according to paragraph 5.2.6. (R157 p.10) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6)",
   "citations": [
-    {"doc": "R157", "page": 6, "score": 15.269, "snippet": "..."},
-    {"doc": "R157", "page": 45, "score": 13.445, "snippet": "..."},
-    {"doc": "R079", "page": 6, "score": 12.615, "snippet": "..."},
-    {"doc": "R079", "page": 6, "score": 10.797, "snippet": "..."}
+    {"doc": "R157", "page": 10, "score": 17.552, "snippet": "The maximum speed up to which the system is permitted to operate is 130 km/h."},
+    {"doc": "R079", "page": 6, "score": 12.641, "snippet": "\"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate."},
+    {"doc": "R157", "page": 44, "score": 11.54, "snippet": "Reference Following data sheets are pictorial examples of simulations which determines conditions under which ALKS travelling at a speed up to 60 km/h shall avoid a collision ..."},
+    {"doc": "R079", "page": 6, "score": 10.785, "snippet": "speed up to which an ACSF is designed to operate."}
   ],
   "backend": "lexical",
-  "latency_ms": 3
+  "latency_ms": 4
 }

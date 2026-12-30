@@ -4,7 +4,7 @@ Ask a question about vehicle regulations in plain English, get an answer with th
 
 This is a small retrieval-augmented generation (RAG) service over six UNECE regulations
 (R79 steering, R152 AEBS, R155 cyber security, R156 software update, R157 ALKS, R13-H braking),
-289 pages in total. It runs offline with no API key: a keyword retriever answers by itself, and
+327 pages in total. It runs offline with no API key: a keyword retriever answers by itself, and
 if you have Ollama installed a local LLM writes the answer from the same retrieved pages.
 
 ```
@@ -18,10 +18,10 @@ offline backend (no model, BM25 keyword retrieval):
 
 | metric | result |
 |---|---|
-| retrieval hit@1 | 11/20 (55%) |
+| retrieval hit@1 | 10/20 (50%) |
 | retrieval hit@4 | 17/20 (85%) |
 | answer cites the expected page | 14/20 (70%) |
-| MRR | 0.658 |
+| MRR | 0.633 |
 
 The full per-question output is in [docs/eval_output.txt](docs/eval_output.txt); the JSON is in
 `eval/results.json`. Numbers come from the offline backend. With Ollama the retrieval is dense
@@ -111,7 +111,7 @@ writes `eval/results.json`.
 2. `scripts/extract_pages.py` turns each PDF page into one JSON row: `doc`, `page`, `text`.
    Keeping the page number on every row is what makes citations possible.
 3. `scripts/build_index.py` splits every page into ~1100-character chunks that never cross a page
-   boundary, and optionally embeds them with Ollama.
+   boundary, and optionally embeds them with Ollama. The current build makes 921 chunks.
 4. `app/retriever.py` ranks chunks with BM25 (keyword) or cosine similarity (embeddings).
 5. `app/generator.py` builds a prompt from the top chunks and asks llama3.2 for an answer with
    `(R157 p.6)` style citations. Without a model it returns the best-matching sentences, already cited.
@@ -133,13 +133,19 @@ docs/           example output, evaluation output
 |---|---|---|---|
 | R155 | Cyber security and CSMS | OJ L 82, 9.3.2021, p. 30 | 30 |
 | R156 | Software update and SUMS | OJ L 82, 9.3.2021, p. 60 | 15 |
-| R157 | Automated Lane Keeping Systems | OJ L 82, 9.3.2021, p. 75 | 63 |
+| R157 | Automated Lane Keeping Systems, 01 series as amended | UNECE ECE/TRANS/505/Rev.3/Add.156/Amend.4, 3.3.2023 | 101 |
 | R152 | Advanced Emergency Braking | OJ L, 27.9.2024, 2024/2497 | 38 |
 | R079 | Steering equipment | OJ L, 10.1.2025, 2025/3 | 83 |
 | R13-H | Braking of passenger cars | OJ L, 24.2.2023, 2023/401 | 60 |
 
-The PDFs are not committed (about 30 MB). Run `python scripts/download_docs.py` to fetch them;
+The PDFs are not committed (about 34 MB). Run `python scripts/download_docs.py` to fetch them;
 `data/pages.jsonl.gz` is committed so the index can be rebuilt without them.
+
+R157 is the current revision: the 01 series (in force since 4 January 2023) raises the permitted
+ALKS speed to 130 km/h, and the text here is the consolidated amendment 4 document from UNECE.
+The other five come from the EU Official Journal. When the R157 text changed, four evaluation
+questions moved to new pages and one was rewritten for the new 130 km/h limit; the numbers below
+are from the current corpus, not the old one.
 
 ## Limits
 
