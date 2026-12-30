@@ -1,0 +1,24 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # lexical works offline; set RAG_BACKEND=ollama (and build vectors) to use the local model
+      RAG_BACKEND: ${RAG_BACKEND:-lexical}
+      OLLAMA_URL: ${OLLAMA_URL:-http://ollama:11434}
+    restart: unless-stopped
+
+  # Optional local models: docker compose --profile llm up
+  # Then: docker compose exec ollama ollama pull llama3.2 && ollama pull nomic-embed-text
+  # and rebuild the index with --backend ollama inside the api container.
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  ollama:
