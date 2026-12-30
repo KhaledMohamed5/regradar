@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+.venv
+data/pdfs
+data/index/vectors.npy
+docs
+*.zip
