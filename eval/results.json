@@ -1,0 +1,196 @@
+{
+  "summary": {
+    "backend": "lexical",
+    "k": 4,
+    "questions": 20,
+    "hit_at_1": "11/20",
+    "hit_at_k": "17/20",
+    "mrr": 0.658,
+    "citation_accuracy": "14/20",
+    "hit_at_1_pct": 55.0,
+    "hit_at_k_pct": 85.0,
+    "citation_accuracy_pct": 70.0
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "What must the vehicle manufacturer's monitoring cover after a vehicle is first registered?",
+      "expected": "R155 p.7",
+      "top1": "R155 p.7",
+      "rank": 1,
+      "cited": true,
+      "answer": "The vehicle manufacturer shall demonstrate that the processes used within their Cybersecurity Management System will ensure that the monitoring referred to in paragraph 7.2.2.2(g) shall be continual. (R155 p.7) (a) Include vehicles after first registration in the monitoring; (R155 p.7) The vehicle manufacturer may obtain a new vehicle approval for the purpose of differentiating software versions intended to be used on vehicles already registered in the market from the software versions that are used on new vehicles. (R157 p.18)"
+    },
+    {
+      "id": "q02",
+      "question": "Who submits the application for a Certificate of Compliance for CSMS?",
+      "expected": "R155 p.6",
+      "top1": "R155 p.6",
+      "rank": 1,
+      "cited": true,
+      "answer": "When this assessment has been satisfactorily completed and in receipt of a signed declaration from the manufacturer according to the model as defined in Appendix 1 to Annex 1, a certificate named Certificate of Compliance for CSMS as described in Annex 4 to this Regulation (hereinafter the Certificate of Compliance for CSMS) shall be granted to the manufacturer. (R155 p.6) The Approval Authority or its Technical Service shall use the model set out in Annex 4 to this Regulation for the Certificate of Compliance for CSMS. (R155 p.6) The Certificate of Compliance for CSMS shall remain valid for a maximum of three years from the date of deliverance of the certificate unless it is withdrawn. (R155 p.6)"
+    },
+    {
+      "id": "q03",
+      "question": "What documents must accompany an application for vehicle type approval?",
+      "expected": "R155 p.3",
+      "top1": "R152 p.4",
+      "rank": 3,
+      "cited": false,
+      "answer": "The application for approval of a vehicle type with regard to the AEBS shall be submitted by the vehicle manufacturer or by his authorised representative. (R152 p.4) The application for approval of a vehicle type with regard to the ALKS shall be submitted by the vehicle manufacturer or by the manufacturer\u2019s authorized representative. (R157 p.4) The application for approval of a vehicle type with regard to braking shall be submitted by the vehicle manufacturer or by his duly accredited representative. (R13H p.5)"
+    },
+    {
+      "id": "q04",
+      "question": "What must the manufacturer implement to detect and prevent cyberattacks against a vehicle type?",
+      "expected": "R155 p.8",
+      "top1": "R155 p.8",
+      "rank": 1,
+      "cited": true,
+      "answer": "(a) Detect and prevent cyberattacks against vehicles of the vehicle type; (R155 p.8) The vehicle manufacturer shall implement measures for the vehicle type to: (R155 p.8) (b) Support the monitoring capability of the vehicle manufacturer with regards to detecting threats, vulnerabilities and cyberattacks relevant to the vehicle type; (R155 p.8)"
+    },
+    {
+      "id": "q05",
+      "question": "What is a Software Update Management System (SUMS)?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.2",
+      "rank": 1,
+      "cited": true,
+      "answer": "\u2018Software Update Management System (SUMS)\u2019 means a systematic approach defining organizational processes and procedures to comply with the requirements for delivery of software updates according to this Regulation. (R156 p.2) The Approval Authority which has granted the Certificate of Compliance for Software Update Management System may at any time verify its continued compliance. (R156 p.4) The Certificate of Compliance for Software Update Management System may be withdrawn if the requirements laid down in this Regulation are no longer met. (R156 p.4)"
+    },
+    {
+      "id": "q06",
+      "question": "What is the RX Software Identification Number (RXSWIN)?",
+      "expected": "R156 p.2",
+      "top1": "R156 p.2",
+      "rank": 1,
+      "cited": true,
+      "answer": "\u2018RX Software Identification Number (RXSWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the Regulation No X type approval relevant characteristics of the vehicle. (R156 p.2) \u2018R157 Software Identification Number (R157 SWIN)\u2019 means a dedicated identifier, defined by the vehicle manufacturer, representing information about the type approval relevant software of the Electronic Control System contributing to the UN Regulation No 157 type approval relevant characteristics of the vehicle. (R157 p.4) Documentation describing the configuration of any relevant type approved systems before and after an update, this shall include unique identification for the type approved system\u2019s hardware and software (including software versions) and any relevant vehicle or system parameters; (R156 p.6)"
+    },
+    {
+      "id": "q07",
+      "question": "How must the vehicle user be able to learn about software updates?",
+      "expected": "R156 p.5",
+      "top1": "R156 p.8",
+      "rank": 4,
+      "cited": true,
+      "answer": "(b) The vehicle user is able to be informed about the changes implemented and any related updates to the user manual (if applicable). (R156 p.8) A process whereby the vehicle user is able to be informed about updates; (R156 p.5) The vehicle manufacturer shall demonstrate that the vehicle user is able to be informed about an update before the update is executed. (R156 p.7)"
+    },
+    {
+      "id": "q08",
+      "question": "What is a transition demand?",
+      "expected": "R157 p.2",
+      "top1": "R157 p.9",
+      "rank": null,
+      "cited": false,
+      "answer": "During the transition phase, the transition demand shall be escalated latest after 4 s after the start of the transition demand. (R157 p.9) A transition demand shall only be terminated once the system is deactivated or a minimum risk manoeuvre has started. (R157 p.9) In case the driver is not responding to a transition demand by deactivating the system (either as described in paragraph 6.2.4 or 6.2.5), a minimum risk manoeuvre shall be started, earliest 10 s after the start of the transition demand. (R157 p.9)"
+    },
+    {
+      "id": "q09",
+      "question": "What is the maximum speed at which the ALKS is permitted to operate?",
+      "expected": "R157 p.6",
+      "top1": "R157 p.6",
+      "rank": 1,
+      "cited": true,
+      "answer": "The maximum speed up to which the system is permitted to operate is 60 km/h. (R157 p.6) \"Specified maximum speed Vsmax\" means the maximum speed up to which an ACSF is designed to operate. (R079 p.6) While the ALKS vehicle is not at standstill, the system shall adapt the speed to adjust the distance to a vehicle in front in the same lane to be equal or greater than the minimum following distance. (R157 p.6)"
+    },
+    {
+      "id": "q10",
+      "question": "What must the system do if the driver does not resume control during the transition phase?",
+      "expected": "R157 p.6",
+      "top1": "R157 p.9",
+      "rank": 2,
+      "cited": true,
+      "answer": "If the driver fails to resume control of the DDT during the transition phase, the system shall perform a minimum risk manoeuvre. (R157 p.6) During the transition phase and the Minimum Risk Manoeuvre, the system shall instruct the driver in an intuitive and unambiguous way to take over manual control of the vehicle. (R157 p.15) Transition demand and system operation during transition phase The fulfilment of the provisions of this paragraph shall be demonstrated by the manufacturer to the technical service during the inspection of the safety approach as part of the assessment to Annex 4 (in particular for conditions not tested under Annex 5) and according to the relevant tests in Annex 5. (R157 p.9)"
+    },
+    {
+      "id": "q11",
+      "question": "What is a Minimum Risk Manoeuvre?",
+      "expected": "R157 p.3",
+      "top1": "R157 p.10",
+      "rank": null,
+      "cited": false,
+      "answer": "During the minimum risk manoeuvre the vehicle shall be slowed down inside the lane or, in case the lane markings are not visible, remain on an appropriate trajectory taking into account surrounding traffic and road infrastructure, with an aim of achieving a deceleration demand not greater than 4,0 m/s2. (R157 p.10) Additionally, the signal to activate the hazard warning lights shall be generated with the start of the minimum risk manoeuvre. (R157 p.10) The minimum risk manoeuvre shall bring the vehicle to standstill unless the system is deactivated by the driver during the manoeuvre. (R157 p.10)"
+    },
+    {
+      "id": "q12",
+      "question": "When must a transition demand be initiated if the driver availability warning continues?",
+      "expected": "R157 p.11",
+      "top1": "R157 p.11",
+      "rank": 1,
+      "cited": true,
+      "answer": "As soon as the driver is deemed to be unavailable, or fewer than two availability criteria can be monitored, the system shall immediately provide a distinctive warning until appropriate actions of the driver are detected or until a transition demand is initiated. (R157 p.11) At the latest, a transition demand shall be initiated according to paragraph 5.4 if this warning continues for 15s. (R157 p.11) Driver presence A transition demand shall be initiated according to paragraph 5.4 if any of the following conditions is met: (R157 p.10)"
+    },
+    {
+      "id": "q13",
+      "question": "Within which speed range must the AEBS be active?",
+      "expected": "R152 p.7",
+      "top1": "R152 p.9",
+      "rank": 2,
+      "cited": true,
+      "answer": "Speed range The system shall be active at least within the vehicle speed range between 20 km/h and 60 km/h and at all vehicle load conditions, unless deactivated as per paragraph 5.4. (R152 p.9) Speed Reduction by Braking Demand In absence of driver's input which would lead to interruption according to paragraph 5.3.2., the AEBS shall be able to achieve an impact speed that is less or equal to the maximum relative impact speed as shown in the following table, provided: (R152 p.9) speed range between 10 km/h and 60 km/h and at all vehicle load conditions, unless deactivated as per paragraph 5.4. (R152 p.7)"
+    },
+    {
+      "id": "q14",
+      "question": "What braking demand must the AEBS make when an imminent collision is detected?",
+      "expected": "R152 p.7",
+      "top1": "R152 p.9",
+      "rank": 4,
+      "cited": false,
+      "answer": "Emergency Braking When the system has detected the possibility of an imminent collision, there shall be a braking demand of at least 5.0 m/s2 to the service braking system of the vehicle. (R152 p.9) \"Advanced Emergency Braking System (AEBS)\" means a system which can automatically detect an imminent forward collision and activate the vehicle braking system to decelerate the vehicle with the purpose of avoiding or mitigating a collision. (R152 p.2) \"Collision Warning\" means a warning emitted by the AEBS to the driver when the AEBS has detected an imminent forward collision. (R152 p.2)"
+    },
+    {
+      "id": "q15",
+      "question": "What is a collision warning?",
+      "expected": "R152 p.2",
+      "top1": "R152 p.11",
+      "rank": null,
+      "cited": false,
+      "answer": "Collision warning When the AEBS has detected the possibility of a collision with a bicycle crossing the road at a constant speed of 15 km/h (within the conditions specified in paragraph 5.2.3.4.) a collision warning shall be provided as specified in paragraph 5.5.1. (R152 p.11) The collision warning may be aborted if the conditions prevailing a collision are no longer present. (R152 p.11) This does not prohibit higher deceleration demand values than 5 m/s2 during the collision warning for very short durations, e.g. (R152 p.11)"
+    },
+    {
+      "id": "q16",
+      "question": "What is an Emergency Steering Function (ESF)?",
+      "expected": "R079 p.5",
+      "top1": "R079 p.5",
+      "rank": 1,
+      "cited": true,
+      "answer": "\"Emergency Steering Function (ESF)\" means a control function which can automatically detect a potential collision and automatically activate the vehicle steering system for a limited duration, to steer the vehicle with the purpose of avoiding or mitigating a collision, with: (R079 p.5) Advanced Emergency Braking System (AEBS), Electronic Stability Control (ESC), Brake Assist System (BAS) or Emergency Steering Function (ESF)) shall not be deactivated in case of deactivation of ALKS. (R157 p.13) \"Risk Mitigation Function (RMF)\" means an emergency function which can, in the event the driver becomes unresponsive, automatically activate the vehicle steering system for a limited duration to steer the vehicle with the purpose of bringing the vehicle to a safe stop within a target stop area. (R079 p.5)"
+    },
+    {
+      "id": "q17",
+      "question": "What is ACSF of Category A?",
+      "expected": "R079 p.4",
+      "top1": "R079 p.26",
+      "rank": 3,
+      "cited": false,
+      "answer": "(Reserved for ACSF of Category B2) 5.6.4. (R079 p.26) Special Provisions for ACSF of Category C Power-driven vehicles equipped with an ACSF of Category C and trailers supporting lane change function(s) shall fulfil the relevant following requirements. (R079 p.26) A power-driven vehicle equipped with an ACSF of Category C shall also be equipped with an ACSF of Category B1 complying with the requirements of this UN Regulation. (R079 p.26)"
+    },
+    {
+      "id": "q18",
+      "question": "What are the Type-0 test conditions for the service braking system?",
+      "expected": "R13H p.28",
+      "top1": "R13H p.28",
+      "rank": 1,
+      "cited": true,
+      "answer": "of this annex) the hot performance of the service braking system shall be measured in the same conditions (and in particular at a mean control force no greater than the mean force actually used) as for the Type-0 test with the engine disconnected (the temperature conditions may be different). (R13H p.27) Recovery performance At the end of the recovery procedure, the recovery performance of the service braking system shall be measured in the same conditions as for the Type-0 test with the engine disconnected (the temperature conditions may be different), using a mean force on the control, which is not more than the mean control force used in the corresponding Type-0 test. (R13H p.28) emperature conditions may be different), using a mean force on the control, which is not more than the mean control force used in the corresponding Type-0 test. (R13H p.28)"
+    },
+    {
+      "id": "q19",
+      "question": "What must the secondary braking system be able to do?",
+      "expected": "R13H p.6",
+      "top1": "R13H p.6",
+      "rank": 1,
+      "cited": true,
+      "answer": "below, or of any other failure of the service braking system (malfunction, partial or total exhaustion of an energy reserve), that part of the service braking system which is not affected by the failure, shall be able to bring the vehicle to a halt in the conditions prescribed for secondary braking; (R13H p.7) Secondary braking system The secondary braking system shall make it possible by application of the service brake control to halt the vehicle within a reasonable distance in the event of failure of the service braking system. (R13H p.6) Where braking torque for a particular axle or axles is provided by both a friction braking system and an electrical regenerative braking system of category B, disconnection of the latter source is permitted, providing that the friction braking source remains permanently connected and able to provide the compen\u00ad sation referred to in paragraph 5.2.7.1. (R13H p.9)"
+    },
+    {
+      "id": "q20",
+      "question": "What stopping distance must the secondary braking system achieve from 100 km/h?",
+      "expected": "R13H p.29",
+      "top1": "R13H p.29",
+      "rank": 1,
+      "cited": true,
+      "answer": "The secondary braking system shall give a stopping distance not exceeding the following value: (R13H p.29) ll be possible after eight full stroke actuations of the service brake control, to achieve at the ninth application, at least the performance prescribed for the secondary (emergency) braking system (see table below). (R079 p.46) The performance of a braking system shall be determined by measuring the stopping distance in relation to the initial speed of the vehicle and/or by measuring the mean fully developed deceleration during the test. (R13H p.24)"
+    }
+  ]
+}
