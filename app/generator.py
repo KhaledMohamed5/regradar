@@ -89,6 +89,25 @@ def _best_sentences(question: str, hits, max_sentences: int = 3) -> List[str]:
     return picked
 
 
+def best_sentence(question: str, chunk: Chunk, max_chars: int = 260) -> str:
+    """The sentence inside a chunk that answers the question best.
+
+    Citations show this instead of the chunk's opening words, so the evidence
+    under an answer is the line the answer came from.
+    """
+    terms = set(tokenize(question))
+    sentences = [" ".join(part.split()) for part in SENTENCE_RE.split(chunk.text)]
+    sentences = [s for s in sentences if len(s) > 25]
+    if not sentences:
+        return " ".join(chunk.text.split())[:max_chars]
+    scored = []
+    for sentence in sentences:
+        overlap = len(terms & set(tokenize(sentence)))
+        scored.append((overlap, sentence))
+    scored.sort(key=lambda pair: -pair[0])
+    return scored[0][1][:max_chars]
+
+
 def extractive_answer(question: str, hits) -> str:
     sentences = _best_sentences(question, hits)
     if not sentences:

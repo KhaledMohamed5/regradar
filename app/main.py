@@ -83,7 +83,12 @@ def ask(request: AskRequest) -> AskResponse:
         answer = generator.extractive_answer(request.question, hits)
 
     citations = [
-        Citation(doc=chunk.doc, page=chunk.page, score=round(score, 3), snippet=" ".join(chunk.text.split())[:220])
+        Citation(
+            doc=chunk.doc,
+            page=chunk.page,
+            score=round(score, 3),
+            snippet=generator.best_sentence(request.question, chunk),
+        )
         for chunk, score in hits
     ]
     return AskResponse(
