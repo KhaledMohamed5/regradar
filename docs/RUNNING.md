@@ -68,7 +68,7 @@ The image builds the keyword index at build time and serves on port 8000.
 ## Rebuilding the corpus from the PDFs
 
 ```bash
-python scripts/download_docs.py   # six PDFs into data/pdfs/ (about 34 MB)
+python scripts/download_docs.py   # six PDFs into data/pdfs/ (about 13 MB)
 python scripts/extract_pages.py   # PDFs -> data/pages.jsonl.gz
 python scripts/build_index.py     # pages -> data/index/chunks.jsonl
 ```

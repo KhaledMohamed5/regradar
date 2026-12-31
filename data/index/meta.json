@@ -1,9 +1,10 @@
 {
   "built_at": "2026-12-30T23:28:50+00:00",
-  "backend": "ollama",
-  "has_vectors": true,
-  "embed_model": "nomic-embed-text",
+  "backend": "lexical",
+  "has_vectors": false,
+  "embed_model": null,
   "chunk_chars": 1100,
   "chunk_overlap": 160,
-  "chunks": 921
+  "chunks": 921,
+  "note": "chunks.jsonl is committed; vectors.npy is not. Build it with scripts/build_index.py --backend ollama."
 }
