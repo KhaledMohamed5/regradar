@@ -1,5 +1,11 @@
 # UNECE RAG
 
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![Evaluation](https://img.shields.io/badge/eval-50%20questions-6f42c1)](#results)
+[![License](https://img.shields.io/badge/license-MIT-3DA639)](LICENSE)
+
 A question-answering service over six UNECE vehicle regulations. You ask a question in plain
 English and get an answer with the page it came from, so the claim can be checked instead of
 trusted.
@@ -45,25 +51,19 @@ Ollama models are present. The dense path is marked experimental everywhere it a
 
 ## Architecture
 
-```
-data/pdfs/*.pdf            scripts/download_docs.py     six regulations, PDF
-      |
-      v
-data/pages.jsonl.gz        scripts/extract_pages.py     one JSON row per page: doc, page, text
-      |
-      v
-data/index/chunks.jsonl    scripts/build_index.py       ~1100 chars, 160 overlap, never across a page
-      |
-      +--> data/index/vectors.npy  (optional)           nomic-embed-text, 768 dims
-      |
-      v
-app/retriever.py           BM25 + phrase bonus   |  cosine similarity
-      |
-      v
-app/generator.py           extractive fallback   |  Ollama /api/generate
-      |
-      v
-app/main.py                GET /health, POST /ask  (FastAPI)
+```mermaid
+flowchart TD
+    A["PDFs<br/>data/pdfs/"] -->|"scripts/download_docs.py"| B["data/pages.jsonl.gz<br/>one row per page: doc, page, text"]
+    B -->|"scripts/extract_pages.py"| C["data/index/chunks.jsonl<br/>about 1100 chars, 160 overlap, never across a page"]
+    C -.->|"build_index.py --backend ollama"| V["data/index/vectors.npy<br/>nomic-embed-text, 768 dims"]
+    C --> D{"retriever"}
+    V -.-> D
+    D -->|"BM25 + phrase bonus (default)"| E["top 4 chunks<br/>doc, page, score"]
+    D -->|"cosine similarity"| E
+    E --> F{"generator"}
+    F -->|"no model: extractive, 3 sentences"| G["answer with (DOC p.PAGE) citations"]
+    F -->|"Ollama /api/generate"| G
+    G --> H["POST /ask JSON<br/>answer, citations, backend, latency_ms"]
 ```
 
 **1. Corpus.** `scripts/download_docs.py` reads `data/docs.json` and fetches each regulation as a
@@ -105,6 +105,27 @@ pulled; otherwise it serves keyword retrieval.
 | `qwen2.5:0.5b` | generation | yes (only model that fits in 1.9 GB RAM) |
 | `llama3.2` | generation, default name in `config.py` | no, could not be loaded on that machine |
 
+### Request flow
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant C as Client
+    participant A as FastAPI /ask
+    participant R as Retriever
+    participant L as Local model (Ollama)
+    C->>A: POST with the question
+    A->>R: search, BM25 or embed the question and use cosine
+    R-->>A: top 4 chunks with doc, page, score
+    alt model present and backend allows it
+        A->>L: /api/generate with 4 numbered context blocks
+        L-->>A: answer text with (DOC p.PAGE)
+    else no model
+        A->>A: keep the 3 sentences with highest overlap
+    end
+    A-->>C: answer, citations, backend, latency_ms
+```
+
 ## Run it
 
 ```bash
@@ -143,6 +164,9 @@ Or from the terminal: `python scripts/ask.py "What braking demand must the AEBS 
 
 ## Optional: local models
 
+<details>
+<summary>Model setup: embeddings, generation, and the cost of building the index</summary>
+
 ```bash
 ollama pull nomic-embed-text
 ollama pull qwen2.5:0.5b          # or any model that fits your RAM
@@ -152,7 +176,10 @@ RAG_BACKEND=ollama uvicorn app.main:app --reload
 
 Set `RAG_LLM_MODEL` if you use a different generation model. Building the embedding index takes
 about 10 minutes for 921 chunks on 2 vCPU; embeddings are written to `data/index/vectors.npy`,
-which is deliberately not committed.
+which is deliberately not committed. `RAG_BACKEND=auto` picks the dense path only when the server
+answers and both models are pulled, so a machine without Ollama still serves keyword results.
+
+</details>
 
 ## Docker
 
@@ -184,7 +211,25 @@ evidence. Questions cover definitions, numeric limits, required processes and an
 | MRR | mean reciprocal rank of the first correct page |
 | latency p50 / p95 | wall time per question, retrieval plus answer |
 
+<details>
+<summary>Full evaluation output: both rows, per question</summary>
+
+```
+lexical   hit@1 26/50 (52.0%)   hit@4 42/50 (84.0%)   citations 36/50 (72.0%)   MRR 0.653   p50 1.5 ms / p95 4.8 ms
+ollama    hit@1 22/50 (44.0%)   hit@4 38/50 (76.0%)   citations 0/50 (0.0%)    MRR 0.568   p50 10,361 ms / p95 15,058 ms
+```
+
+The per-question tables, one line each with the expected page, the top result and whether the
+answer cited it, are in [docs/eval_output.txt](docs/eval_output.txt) (keyword) and
+[docs/eval_output_ollama.txt](docs/eval_output_ollama.txt) (embeddings + generation). Raw JSON is in
+`eval/results.json` and `eval/results_ollama.json`.
+
+</details>
+
 ## Repository layout
+
+<details>
+<summary>What each directory holds</summary>
 
 ```
 app/          config, corpus loader, retriever (BM25 + dense), generator, FastAPI app
@@ -195,6 +240,8 @@ docs/         example output, both evaluation logs, RUNNING.md (clone, run, eval
 Dockerfile    python:3.12-slim image, builds the keyword index at build time
 docker-compose.yml  the service, plus an optional Ollama profile
 ```
+
+</details>
 
 ## Corpus
 
