@@ -138,7 +138,7 @@ app/            config, corpus loader, retriever, generator, FastAPI app
 scripts/        download, extract, build_index, ask (CLI)
 eval/           50 questions + runner + both result files
 data/           docs.json (sources), pages.jsonl.gz (page text), index/ (chunks)
-docs/           example output, evaluation output
+docs/           example output, evaluation output, RUNNING.md (clone, run, eval)
 ```
 
 ## The documents
