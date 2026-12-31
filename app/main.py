@@ -29,9 +29,9 @@ class AskResponse(BaseModel):
 
 
 app = FastAPI(
-    title="UNECE RAG demo",
+    title="RegRadar",
     version="1.0.0",
-    description="Ask questions about UNECE vehicle regulations (R79, R152, R155, R156, R157, R13-H) and get answers with page citations.",
+    description="RegRadar: ask questions about UNECE vehicle regulations (R79, R152, R155, R156, R157, R13-H) and get answers with page citations.",
 )
 
 STATE = {}

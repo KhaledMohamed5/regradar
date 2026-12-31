@@ -1,4 +1,6 @@
-# UNECE RAG
+# RegRadar
+
+**RegRadar: a citation-grounded RAG assistant over UNECE vehicle regulations.**
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -129,8 +131,8 @@ sequenceDiagram
 ## Run it
 
 ```bash
-git clone https://github.com/KhaledMohamed5/unece-rag.git
-cd unece-rag
+git clone https://github.com/KhaledMohamed5/regradar.git
+cd regradar
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload

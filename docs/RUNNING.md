@@ -7,8 +7,8 @@ the default backend is a keyword retriever, and an optional local LLM writes the
 ## Clone and run
 
 ```bash
-git clone https://github.com/KhaledMohamed5/unece-rag.git
-cd unece-rag
+git clone https://github.com/KhaledMohamed5/regradar.git
+cd regradar
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload

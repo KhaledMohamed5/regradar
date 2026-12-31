@@ -24,7 +24,7 @@ def main() -> None:
         last_error = None
         for url in urls:
             try:
-                req = urllib.request.Request(url, headers={"Accept": "*/*", "User-Agent": "unece-rag-demo/1.0"})
+                req = urllib.request.Request(url, headers={"Accept": "*/*", "User-Agent": "regradar/1.0"})
                 with urllib.request.urlopen(req, timeout=180) as resp, open(target, "wb") as fh:
                     fh.write(resp.read())
                 break
